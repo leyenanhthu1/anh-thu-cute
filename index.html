@@ -1,0 +1,1228 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sử 10 HK1 (2026–2027) — Liquid Glass Study & Thi Thử</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --glass-bg: rgba(255, 255, 255, 0.14);
+      --glass-bg-strong: rgba(255, 255, 255, 0.22);
+      --glass-border: rgba(255, 255, 255, 0.34);
+      --glass-shadow: 0 20px 50px rgba(3, 10, 28, 0.35), inset 0 1px 0 rgba(255, 255, 255, 0.45);
+      --text-main: #f8fafc;
+      --text-muted: rgba(241, 245, 249, 0.78);
+    }
+
+    * {
+      box-sizing: border-box;
+      font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    }
+
+    html, body {
+      margin: 0;
+      padding: 0;
+      min-height: 100vh;
+      background: #070b19;
+      color: var(--text-main);
+      overflow-x: hidden;
+    }
+
+    /* Animated Aurora Background */
+    .aurora-bg {
+      position: fixed;
+      inset: 0;
+      z-index: -2;
+      overflow: hidden;
+      background: radial-gradient(circle at 20% 20%, #172554 0%, #070b19 55%, #040711 100%);
+    }
+
+    .aurora-blob {
+      position: absolute;
+      border-radius: 9999px;
+      filter: blur(85px);
+      opacity: 0.62;
+      animation: auroraFloat 18s ease-in-out infinite alternate;
+      will-change: transform;
+    }
+
+    .blob-1 {
+      width: 520px;
+      height: 520px;
+      top: -120px;
+      left: -80px;
+      background: linear-gradient(135deg, #38bdf8, #6366f1);
+    }
+
+    .blob-2 {
+      width: 580px;
+      height: 580px;
+      bottom: -160px;
+      right: -100px;
+      background: linear-gradient(135deg, #ec4899, #8b5cf6);
+      animation-duration: 22s;
+      animation-delay: -5s;
+    }
+
+    .blob-3 {
+      width: 420px;
+      height: 420px;
+      top: 40%;
+      left: 48%;
+      background: linear-gradient(135deg, #14b8a6, #3b82f6);
+      animation-duration: 26s;
+      animation-delay: -9s;
+    }
+
+    @keyframes auroraFloat {
+      0% { transform: translate(0, 0) scale(1) rotate(0deg); }
+      50% { transform: translate(45px, -35px) scale(1.12) rotate(12deg); }
+      100% { transform: translate(-35px, 40px) scale(0.96) rotate(-10deg); }
+    }
+
+    /* Apple Liquid Glass Card */
+    .liquid-glass {
+      position: relative;
+      background: var(--glass-bg);
+      backdrop-filter: blur(24px) saturate(180%);
+      -webkit-backdrop-filter: blur(24px) saturate(180%);
+      border: 1px solid var(--glass-border);
+      box-shadow: var(--glass-shadow);
+      border-radius: 26px;
+      transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.28s ease, box-shadow 0.28s ease;
+      overflow: hidden;
+    }
+
+    .liquid-glass::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+      background: radial-gradient(
+        420px circle at var(--mx, 50%) var(--my, 0%),
+        rgba(255, 255, 255, 0.22),
+        transparent 65%
+      );
+      opacity: 0;
+      transition: opacity 0.25s ease;
+    }
+
+    .liquid-glass:hover::before {
+      opacity: 1;
+    }
+
+    .liquid-glass-strong {
+      background: var(--glass-bg-strong);
+      backdrop-filter: blur(28px) saturate(190%);
+      -webkit-backdrop-filter: blur(28px) saturate(190%);
+      border: 1px solid rgba(255, 255, 255, 0.42);
+      box-shadow: 0 24px 60px rgba(2, 6, 23, 0.45), inset 0 1px 0 rgba(255, 255, 255, 0.55);
+      border-radius: 24px;
+    }
+
+    .glass-btn {
+      background: rgba(255, 255, 255, 0.14);
+      backdrop-filter: blur(16px);
+      border: 1px solid rgba(255, 255, 255, 0.32);
+      box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.4), 0 8px 20px rgba(0, 0, 0, 0.2);
+      transition: all 0.2s ease;
+    }
+
+    .glass-btn:hover {
+      background: rgba(255, 255, 255, 0.24);
+      transform: translateY(-1px);
+    }
+
+    .glass-btn:active {
+      transform: translateY(0) scale(0.98);
+    }
+
+    .glass-btn-primary {
+      background: linear-gradient(135deg, rgba(56, 189, 248, 0.78), rgba(99, 102, 241, 0.85));
+      border: 1px solid rgba(255, 255, 255, 0.48);
+      box-shadow: 0 12px 28px rgba(56, 189, 248, 0.32), inset 0 1px 0 rgba(255, 255, 255, 0.55);
+    }
+
+    .glass-btn-primary:hover {
+      filter: brightness(1.08);
+      transform: translateY(-1px);
+    }
+
+    .glass-input {
+      background: rgba(15, 23, 42, 0.42);
+      border: 1px solid rgba(255, 255, 255, 0.24);
+      color: #f8fafc;
+      border-radius: 14px;
+      padding: 0.65rem 0.9rem;
+      outline: none;
+      transition: border-color 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .glass-input:focus {
+      border-color: rgba(125, 211, 252, 0.85);
+      box-shadow: 0 0 0 3px rgba(56, 189, 248, 0.22);
+    }
+
+    .glass-table th, .glass-table td {
+      border: 1px solid rgba(255, 255, 255, 0.18);
+      padding: 0.7rem 0.85rem;
+      vertical-align: top;
+    }
+
+    .glass-table th {
+      background: rgba(255, 255, 255, 0.14);
+      font-weight: 700;
+    }
+
+    .fade-in {
+      animation: fadeInUp 0.38s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    @keyframes fadeInUp {
+      from { opacity: 0; transform: translateY(14px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    /* Custom Scrollbar */
+    ::-webkit-scrollbar { width: 8px; height: 8px; }
+    ::-webkit-scrollbar-track { background: rgba(255, 255, 255, 0.04); }
+    ::-webkit-scrollbar-thumb { background: rgba(255, 255, 255, 0.25); border-radius: 999px; }
+    ::-webkit-scrollbar-thumb:hover { background: rgba(255, 255, 255, 0.4); }
+  </style>
+</head>
+<body>
+  <!-- Aurora Backdrop -->
+  <div class="aurora-bg" aria-hidden="true">
+    <div class="aurora-blob blob-1"></div>
+    <div class="aurora-blob blob-2"></div>
+    <div class="aurora-blob blob-3"></div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div id="toast" class="fixed bottom-5 right-5 z-50 hidden liquid-glass-strong px-4 py-3 text-sm font-medium text-white max-w-sm"></div>
+
+  <div class="min-h-screen px-3 sm:px-6 py-5 max-w-7xl mx-auto space-y-5">
+    <!-- Top Liquid Glass Header -->
+    <header class="liquid-glass p-4 sm:p-6 flex flex-col lg:flex-row lg:items-center lg:justify-between gap-4">
+      <div>
+        <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/15 border border-white/25 text-xs font-semibold tracking-wide text-sky-200 mb-2">
+          <span>APPLE LIQUID GLASS</span>
+          <span>•</span>
+          <span>ĐỀ CƯƠNG HKI KHỐI 10 (2026–2027)</span>
+        </div>
+        <h1 class="text-2xl sm:text-3xl font-extrabold tracking-tight text-white">
+          Ôn Tập & Thi Thử Lịch Sử 10
+        </h1>
+        <p class="text-sm text-slate-200/80 mt-1">
+          Đầy đủ kiến thức 6 bài, ngân hàng câu hỏi trắc nghiệm & đúng/sai, xáo trộn thông minh, lưu nhật kí & gửi mail chủ.
+        </p>
+      </div>
+
+      <div class="flex flex-wrap items-center gap-2">
+        <button data-tab="review" class="nav-tab glass-btn glass-btn-primary px-4 py-2.5 rounded-2xl text-sm font-semibold text-white">
+          1. Tổng ôn kiến thức
+        </button>
+        <button data-tab="exam" class="nav-tab glass-btn px-4 py-2.5 rounded-2xl text-sm font-semibold text-white">
+          2. Thi thử & Xáo trộn
+        </button>
+        <button data-tab="journal" class="nav-tab glass-btn px-4 py-2.5 rounded-2xl text-sm font-semibold text-white">
+          3. Nhật kí làm bài
+        </button>
+        <button data-tab="settings" class="nav-tab glass-btn px-4 py-2.5 rounded-2xl text-sm font-semibold text-white">
+          4. Cấu hình Mail chủ
+        </button>
+      </div>
+    </header>
+
+    <!-- Student Quick Bar -->
+    <section class="liquid-glass p-4 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3 items-end">
+      <div>
+        <label class="block text-xs text-slate-200/80 mb-1">Họ và tên học sinh *</label>
+        <input id="studentName" type="text" placeholder="Ví dụ: Nguyễn Minh Anh" class="glass-input w-full text-sm" />
+      </div>
+      <div>
+        <label class="block text-xs text-slate-200/80 mb-1">Lớp</label>
+        <input id="studentClass" type="text" placeholder="Ví dụ: 10A1" class="glass-input w-full text-sm" />
+      </div>
+      <div>
+        <label class="block text-xs text-slate-200/80 mb-1">Email chủ nhận báo cáo</label>
+        <input id="ownerEmailQuick" type="email" placeholder="giaovien@example.com" class="glass-input w-full text-sm" />
+      </div>
+      <div class="flex gap-2">
+        <button id="saveStudentBtn" class="glass-btn px-4 py-2.5 rounded-2xl text-sm font-semibold text-white w-full">
+          Lưu thông tin
+        </button>
+      </div>
+    </section>
+
+    <!-- TAB 1: TỔNG ÔN KIẾN THỨC -->
+    <main id="panel-review" class="tab-panel fade-in space-y-4">
+      <div class="flex flex-wrap gap-2" id="reviewTopicFilters"></div>
+      <div id="reviewContent" class="space-y-4"></div>
+    </main>
+
+    <!-- TAB 2: THI THỬ & XÁO TRỘN -->
+    <section id="panel-exam" class="tab-panel hidden fade-in space-y-4">
+      <div class="liquid-glass p-4 sm:p-5 space-y-4">
+        <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-3">
+          <div>
+            <h2 class="text-xl font-bold text-white">Chọn bài thi thử</h2>
+            <p class="text-xs text-slate-200/75">Mỗi lần bắt đầu hoặc bấm "Xáo trộn & Làm lại", câu hỏi và đáp án A/B/C/D sẽ được đảo ngẫu nhiên.</p>
+          </div>
+          <div class="flex flex-wrap items-center gap-2">
+            <div class="liquid-glass-strong px-4 py-2 rounded-2xl text-sm font-bold text-sky-200">
+              Thời gian: <span id="timerDisplay">45:00</span>
+            </div>
+            <button id="reshuffleBtn" class="glass-btn px-4 py-2 rounded-2xl text-sm font-semibold text-white">
+              🔀 Xáo trộn & Làm lại
+            </button>
+            <button id="submitExamBtn" class="glass-btn glass-btn-primary px-5 py-2 rounded-2xl text-sm font-bold text-white">
+              Nộp bài & Chấm điểm
+            </button>
+          </div>
+        </div>
+
+        <div id="examTopicButtons" class="flex flex-wrap gap-2"></div>
+
+        <div class="space-y-1.5">
+          <div class="flex justify-between text-xs text-slate-200/80">
+            <span id="examStatsText">Tiến độ: 0/0 câu</span>
+            <span id="examScopeText">Phạm vi: Tổng hợp tất cả</span>
+          </div>
+          <div class="w-full h-2.5 rounded-full bg-white/10 overflow-hidden border border-white/15">
+            <div id="progressBar" class="h-full bg-gradient-to-r from-sky-400 via-indigo-400 to-fuchsia-400 transition-all duration-300" style="width: 0%"></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-4 items-start">
+        <!-- Question Navigator -->
+        <aside class="lg:col-span-3 liquid-glass p-4 lg:sticky lg:top-4 space-y-3">
+          <div class="text-sm font-bold text-white">Bảng điều hướng câu hỏi</div>
+          <div id="questionNav" class="grid grid-cols-6 sm:grid-cols-8 lg:grid-cols-5 gap-1.5"></div>
+          <div class="text-[11px] text-slate-200/75 space-y-1 pt-2 border-t border-white/15">
+            <div>• Xanh ngọc: Đã làm xong</div>
+            <div>• Viền sáng: Câu hiện tại</div>
+          </div>
+        </aside>
+
+        <!-- Exam Questions List -->
+        <div id="examQuestionsContainer" class="lg:col-span-9 space-y-4"></div>
+      </div>
+
+      <!-- Result Box -->
+      <div id="examResultBox" class="hidden liquid-glass-strong p-5 sm:p-6 space-y-4"></div>
+    </section>
+
+    <!-- TAB 3: NHẬT KÍ LÀM BÀI -->
+    <section id="panel-journal" class="tab-panel hidden fade-in space-y-4">
+      <div class="liquid-glass p-5 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3">
+        <div>
+          <h2 class="text-xl font-bold text-white">Nhật kí làm bài (localStorage)</h2>
+          <p class="text-xs text-slate-200/75">Lưu tự động mọi lần nộp bài thi thử để theo dõi tiến bộ và xuất báo cáo.</p>
+        </div>
+        <div class="flex flex-wrap gap-2">
+          <button id="exportCsvBtn" class="glass-btn px-4 py-2 rounded-2xl text-xs font-semibold text-white">Xuất CSV</button>
+          <button id="exportJsonBtn" class="glass-btn px-4 py-2 rounded-2xl text-xs font-semibold text-white">Xuất JSON</button>
+          <button id="clearJournalBtn" class="glass-btn px-4 py-2 rounded-2xl text-xs font-semibold text-rose-200">Xóa nhật kí</button>
+        </div>
+      </div>
+
+      <div class="liquid-glass p-4 overflow-x-auto">
+        <table class="w-full text-left text-xs sm:text-sm glass-table rounded-2xl overflow-hidden">
+          <thead>
+            <tr>
+              <th>Thời gian</th>
+              <th>Học sinh</th>
+              <th>Lớp</th>
+              <th>Bài thi</th>
+              <th>Điểm quy đổi</th>
+              <th>Thao tác</th>
+            </tr>
+          </thead>
+          <tbody id="journalTableBody"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- TAB 4: CẤU HÌNH MAIL CHỦ -->
+    <section id="panel-settings" class="tab-panel hidden fade-in space-y-4">
+      <div class="liquid-glass p-6 space-y-4 max-w-3xl">
+        <h2 class="text-xl font-bold text-white">Cấu hình gửi báo cáo về Mail chủ</h2>
+        <p class="text-sm text-slate-200/80 leading-relaxed">
+          Trình duyệt tĩnh không thể gửi SMTP trực tiếp nếu không có máy chủ. Hệ thống hỗ trợ 2 cơ chế song song khi nộp bài:
+          (1) Mở <code class="px-1.5 py-0.5 rounded bg-white/15">mailto:</code> tự động điền sẵn kết quả chi tiết tới Mail chủ;
+          (2) Gửi tự động qua <strong>EmailJS</strong> nếu bạn cấu hình Service ID, Template ID và Public Key bên dưới.
+        </p>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+          <div>
+            <label class="block text-xs text-slate-200/80 mb-1">Email chủ (Giáo viên / Quản trị)</label>
+            <input id="cfgOwnerEmail" type="email" class="glass-input w-full text-sm" placeholder="chuhethong@example.com" />
+          </div>
+          <div>
+            <label class="block text-xs text-slate-200/80 mb-1">EmailJS Public Key (tùy chọn)</label>
+            <input id="cfgEmailjsKey" type="text" class="glass-input w-full text-sm" placeholder="public_key_..." />
+          </div>
+          <div>
+            <label class="block text-xs text-slate-200/80 mb-1">EmailJS Service ID (tùy chọn)</label>
+            <input id="cfgEmailjsService" type="text" class="glass-input w-full text-sm" placeholder="service_..." />
+          </div>
+          <div>
+            <label class="block text-xs text-slate-200/80 mb-1">EmailJS Template ID (tùy chọn)</label>
+            <input id="cfgEmailjsTemplate" type="text" class="glass-input w-full text-sm" placeholder="template_..." />
+          </div>
+        </div>
+
+        <div class="flex flex-wrap gap-2 pt-2">
+          <button id="saveSettingsBtn" class="glass-btn glass-btn-primary px-5 py-2.5 rounded-2xl text-sm font-bold text-white">
+            Lưu cấu hình
+          </button>
+          <button id="testMailBtn" class="glass-btn px-5 py-2.5 rounded-2xl text-sm font-semibold text-white">
+            Test gửi báo cáo mới nhất
+          </button>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <script>
+    // =========================================================================
+    // 1. DỮ LIỆU TỔNG ÔN KIẾN THỨC (THEO FILE ĐỀ CƯƠNG HK1 2026-2027)
+    // =========================================================================
+    const TOPICS = [
+      { id: "all", label: "Tất cả các bài" },
+      { id: "bai1", label: "Bài 1: Hiện thực & Nhận thức LS" },
+      { id: "bai2", label: "Bài 2: Tri thức LS & Cuộc sống" },
+      { id: "bai3", label: "Bài 3: Di sản & Du lịch" },
+      { id: "bai4", label: "Bài 4: Văn minh Phương Đông" },
+      { id: "bai5", label: "Bài 5: Văn minh Phương Tây" },
+      { id: "cmcn", label: "CM Công nghiệp cận đại" }
+    ];
+
+    const REVIEW_DATA = [
+      {
+        id: "bai1",
+        title: "Bài 1: HIỆN THỰC LỊCH SỬ VÀ NHẬN THỨC LỊCH SỬ",
+        html: `
+          <h4 class="font-bold text-sky-200 mt-2">1. Lịch sử, hiện thực lịch sử và nhận thức lịch sử</h4>
+          <ul class="list-disc pl-5 space-y-1 text-sm text-slate-100/90">
+            <li><strong>Lịch sử:</strong> Là tất cả những gì diễn ra trong quá khứ, hoặc tác phẩm ghi chép về quá khứ, là một khoa học nghiên cứu về quá khứ của con người.</li>
+            <li><strong>Hiện thực lịch sử:</strong> Toàn bộ những gì đã diễn ra trong quá khứ, tồn tại khách quan, không phụ thuộc vào ý muốn chủ quan của con người; duy nhất, không thể thay đổi, luôn khách quan.</li>
+            <li><strong>Nhận thức lịch sử:</strong> Toàn bộ những tri thức, hiểu biết, ý niệm và hình dung của con người về quá khứ; rất đa dạng, có thể thay đổi theo thời gian, vừa khách quan vừa chủ quan.</li>
+            <li><strong>Quan hệ:</strong> Hiện thực lịch sử có trước, Nhận thức lịch sử có sau.</li>
+          </ul>
+          <h4 class="font-bold text-sky-200 mt-3">2. Đối tượng, chức năng, nhiệm vụ của Sử học</h4>
+          <ul class="list-disc pl-5 space-y-1 text-sm text-slate-100/90">
+            <li><strong>Sử học:</strong> Khoa học nghiên cứu về quá khứ của con người, các sự kiện, hiện tượng đã diễn ra trong xã hội loài người và phát hiện quy luật phát sinh, phát triển.</li>
+            <li><strong>Đối tượng:</strong> Toàn bộ hoạt động của con người trong quá khứ trên mọi lĩnh vực (chính trị, kinh tế, xã hội, văn hóa, quân sự, ngoại giao...).</li>
+            <li><strong>Chức năng:</strong> Khoa học (khôi phục hiện thực lịch sử chính xác, khách quan) và Xã hội (phục vụ cuộc sống hiện tại, giáo dục tư tưởng, tình cảm, đạo đức).</li>
+            <li><strong>Nhiệm vụ:</strong> Giáo dưỡng (nhận thức); Giáo dục, nêu gương; Dự báo.</li>
+          </ul>
+        `
+      },
+      {
+        id: "bai2",
+        title: "Bài 2: TRI THỨC LỊCH SỬ VÀ CUỘC SỐNG",
+        html: `
+          <h4 class="font-bold text-sky-200 mt-2">2. Học tập và khám phá lịch sử suốt đời</h4>
+          <ul class="list-disc pl-5 space-y-1 text-sm text-slate-100/90">
+            <li><strong>2.1. Sự cần thiết:</strong> Kho tàng tri thức LS rộng lớn, tri thức ở nhà trường chỉ là một phần nhỏ; biến đổi không ngừng gắn với nguồn sử liệu, quan điểm mới; mở rộng cơ hội nghề nghiệp.</li>
+            <li><strong>2.2. Thu thập, xử lí thông tin và sử liệu:</strong> (1) Lập thư mục/danh mục; (2) Sưu tầm, đọc, ghi chép; (3) Chọn lọc, phân loại; (4) Xác minh, đánh giá nguồn gốc, thời điểm, nội dung.</li>
+            <li><strong>2.3. Kết nối vào cuộc sống:</strong> Ôn cố tri tân, thấy cội nguồn, giải thích vấn đề thời sự, giữ gìn truyền thống; bảo tàng là nơi lưu giữ, tập trung nhiều nguồn sử liệu.</li>
+          </ul>
+        `
+      },
+      {
+        id: "bai3",
+        title: "Bài 3: SỬ HỌC VỚI CÔNG TÁC BẢO TỒN VÀ PHÁT HUY GIÁ TRỊ DI SẢN VĂN HÓA, DI SẢN THIÊN NHIÊN VÀ PHÁT TRIỂN DU LỊCH",
+        html: `
+          <ul class="list-disc pl-5 space-y-1 text-sm text-slate-100/90">
+            <li><strong>I.1. Mối quan hệ:</strong> Phục dựng quá khứ xác định giá trị di sản (lịch sử, văn hóa, kiến trúc, mĩ thuật...), làm cơ sở khoa học cho bảo tồn và phát huy bền vững.</li>
+            <li><strong>I.2. Vai trò bảo tồn:</strong> Lưu giữ, lan tỏa giá trị, nhớ cội nguồn; khắc phục xuống cấp của di sản vật thể; sưu tầm, truyền nghề, trình diễn cho di sản phi vật thể; tăng đa dạng sinh học & phát triển KT-XH cho di sản thiên nhiên.</li>
+            <li><strong>I.3a. Vai trò LS & văn hóa với du lịch:</strong> Tương tác hai chiều thúc đẩy bảo tồn và phát triển du lịch bền vững.</li>
+            <li><strong>I.3b. Tác động của du lịch:</strong> Doanh thu tái đầu tư bảo tồn, tôn tạo, phục dựng, quản lí di tích và văn hóa phi vật thể.</li>
+          </ul>
+        `
+      },
+      {
+        id: "bai4",
+        title: "CHỦ ĐỀ 3 — BÀI 4: KHÁI NIỆM VĂN MINH. MỘT SỐ NỀN VĂN MINH PHƯƠNG ĐÔNG THỜI KÌ CỔ - TRUNG ĐẠI",
+        html: `
+          <p class="text-sm text-slate-100/90"><strong>1. Khái niệm:</strong> Văn hóa là tổng thể giá trị vật chất và tinh thần do con người sáng tạo trong lịch sử. Văn minh là trạng thái tiến bộ về cả vật chất và tinh thần (trạng thái phát triển cao của văn hóa).</p>
+          <div class="overflow-x-auto mt-3">
+            <table class="w-full text-xs sm:text-sm glass-table rounded-xl overflow-hidden">
+              <thead><tr><th>Nền văn minh</th><th>Thành tựu tiêu biểu</th><th>Ý nghĩa / Ảnh hưởng</th></tr></thead>
+              <tbody>
+                <tr>
+                  <td><strong>Ai Cập cổ đại</strong></td>
+                  <td>Chữ tượng hình (giấy Pa-pi-rút, đá); Toán (đếm 10, Pi ≈ 3,16), lịch pháp, ướp xác; Kim tự tháp, tượng Nhân sư.</td>
+                  <td>Tiêu chí văn minh, lưu truyền tri thức; ảnh hưởng thiên văn, toán học, kiến trúc, du lịch hiện đại.</td>
+                </tr>
+                <tr>
+                  <td><strong>Trung Hoa cổ - trung đại</strong></td>
+                  <td>Giáp cốt, Kim văn, Tiểu triện; Kinh Thi, Thơ Đường, tiểu thuyết Minh - Thanh; Nho giáo, Đạo giáo, Phật giáo; 4 phát minh (in, giấy, thuốc súng, la bàn); Vạn Lí Trường Thành, Tử Cấm Thành, Cửu chương toán thuật, Sử ký.</td>
+                  <td>Ảnh hưởng sâu rộng tới khu vực châu Á; thúc đẩy tri thức, hàng hải, quân sự và sử học.</td>
+                </tr>
+                <tr>
+                  <td><strong>Ấn Độ cổ - trung đại</strong></td>
+                  <td>Chữ Bra-mi, San-krit; Kinh Vê-đa, sử thi; Hin-du giáo, Phật giáo; hệ thống số tự nhiên, căn bậc hai/ba; đền, chùa, tháp, tượng Phật.</td>
+                  <td>Ảnh hưởng mạnh mẽ đến đời sống cư dân và văn hóa khu vực (gồm Đông Nam Á, Việt Nam).</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        `
+      },
+      {
+        id: "bai5",
+        title: "BÀI 5: MỘT SỐ NỀN VĂN MINH PHƯƠNG TÂY",
+        html: `
+          <h4 class="font-bold text-sky-200 mt-2">Văn minh Hy Lạp – La Mã</h4>
+          <ul class="list-disc pl-5 space-y-1 text-sm text-slate-100/90">
+            <li><strong>Chữ viết:</strong> Bảng chữ cái Hy Lạp (24 chữ); chữ La-tinh & chữ số La Mã.</li>
+            <li><strong>Văn học:</strong> Sử thi I-li-át, Ô-đi-xê (Hô-me); kịch A-chi-lút, Xô-phô-clơ, Ơ-pi-rít; thơ Ô-vi-di-ớt.</li>
+            <li><strong>Nghệ thuật:</strong> Đền Pác-te-nông, đấu trường Cô-li-dế, khải hoàn môn; tượng Lực sĩ ném đĩa, Vệ Nữ thành Mi-lô.</li>
+            <li><strong>Khoa học - Kỹ thuật:</strong> Ta-lét, Pi-ta-go, Ơ-cơ-lít, Ác-si-mét, Ptô-lê-mi; Y học Hi-pô-crát; Sử học Hê-rô-đốt, Tuy-xi-dít; bê tông, đòn bẩy, máy bơm.</li>
+            <li><strong>Tư tưởng - Tôn giáo - Thể thao:</strong> Duy vật & duy tâm; thờ đa thần, Cơ Đốc giáo; Ô-lim-pic, Pa-na-thê-nai-a.</li>
+          </ul>
+          <h4 class="font-bold text-sky-200 mt-3">Văn minh Tây Âu thời Phục hưng</h4>
+          <ul class="list-disc pl-5 space-y-1 text-sm text-slate-100/90">
+            <li><strong>Thành tựu:</strong> Đan-tê, Bồ-ca-xi-ô, Xéc-van-téc, Sếch-xpia; Lê-ô-na đờ Vanh-xi, Mi-ken-lăng-giơ, Ra-pha-en; thuyết Nhật tâm Cô-péc-ních, Bru-nô, Ga-li-lê; triết học duy vật.</li>
+            <li><strong>Ý nghĩa:</strong> Cuộc đấu tranh công khai đầu tiên của giai cấp tư sản chống phong kiến & giáo hội lũng đoạn, đề cao giá trị con người.</li>
+          </ul>
+        `
+      },
+      {
+        id: "cmcn",
+        title: "CÁC CUỘC CÁCH MẠNG CÔNG NGHIỆP THỜI CẬN ĐẠI",
+        html: `
+          <ul class="list-disc pl-5 space-y-1 text-sm text-slate-100/90">
+            <li><strong>1. Lần thứ nhất:</strong> Khởi đầu ở Anh (giữa TK XVIII); máy kéo sợi Gien-ni (1764), máy hơi nước Giêm Oát (1782), luyện sắt puddling, đầu máy xe lửa (1814), tàu thủy hơi nước (1807).</li>
+            <li><strong>2. Lần thứ hai:</strong> Điện (Pha-ra-đay, Ê-đi-xơn, Te-xla), động cơ đốt trong, ô tô (Các-Ben, Hen-ri Pho), máy bay (anh em nhà Rai, 1903).</li>
+            <li><strong>3. Ý nghĩa:</strong> Tích cực (năng suất, đô thị công nghiệp, giai cấp tư sản - vô sản, giao lưu văn hóa); Tiêu cực (ô nhiễm, bóc lột lao động nữ/trẻ em, tranh giành thuộc địa).</li>
+          </ul>
+        `
+      }
+    ];
+
+    // =========================================================================
+    // 2. NGÂN HÀNG CÂU HỎI (100% GIỮ NGUYÊN NỘI DUNG & ĐÁP ÁN THEO FILE)
+    // =========================================================================
+    const QUESTION_BANK = [
+      // --- BÀI 1 MCQ (1-10) ---
+      { id: "b1_m1", topic: "bai1", type: "mcq", q: "Câu 1. Hiện thực lịch sử là gì?", options: ["Là tất cả những gì diễn ra trong quá khứ.", "Là tất cả những gì diễn ra trong quá khứ của loài người.", "Là tất cả những gì diễn ra trong quá khứ mà con người nhận thức được.", "Là khoa học tìm hiểu về quá khứ."], ans: 1 },
+      { id: "b1_m2", topic: "bai1", type: "mcq", q: "Câu 2. Nhận thức lịch sử là gì?", options: ["Là những mô tả của con người về quá khứ đã qua.", "Là những công trình nghiên cứu lịch sử.", "Là những hiểu biết của con người về quá khứ, được tái hiện hoặc trình bày theo những cách khác nhau.", "Là những lễ hội lịch sử văn hóa được phục dựng."], ans: 2 },
+      { id: "b1_m3", topic: "bai1", type: "mcq", q: "Câu 3. Ý nào sau đây phản ánh không đúng đối tượng nghiên cứu của Sử học?", options: ["Quá khứ của toàn thể nhân loại.", "Quá khứ của một quốc gia hoặc khu vực trên thế giới.", "Quá khứ của một cá nhân hoặc một nhóm, một cộng đồng người.", "Những hiện tượng tự nhiên xảy ra trong quá khứ."], ans: 3 },
+      { id: "b1_m4", topic: "bai1", type: "mcq", q: "Câu 4. So với hiện thức lịch sử, nhận thức lịch sử có đặc điểm gì?", options: ["Nhận thức lịch sử luôn phản ánh đúng hiện thực lịch sử.", "Nhận thức lịch sử không thể tái hiện đầy đủ hiện thực lịch sử.", "Nhận thức lịch sử thường lạc hậu hơn hiện thực lịch sử.", "Nhận thức lịch sử độc lập, khách quan với hiện thực lịch sử."], ans: 1 },
+      { id: "b1_m5", topic: "bai1", type: "mcq", q: "Câu 5. Khái niệm nào là đúng về Sử học?", options: ["Sử học là khoa học nghiên cứu về hoạt động của con người.", "Sử học là khoa học nghiên cứu về văn hóa của con người.", "Sử học là khoa học nghiên cứu về quá khứ của con người.", "Sử học là khoa học nghiên cứu về tiến hóa của con người."], ans: 2 },
+      { id: "b1_m6", topic: "bai1", type: "mcq", q: "Câu 6. Đối tượng nghiên cứu của Sử học là", options: ["quá trình phát triển của loài người.", "những hoạt động của loài người.", "quá trình tiến hóa của loài người.", "toàn bộ quá khứ của loài người."], ans: 3 },
+      { id: "b1_m7", topic: "bai1", type: "mcq", q: "Câu 7. Nội dung nào sau đây không đúng về khái niệm lịch sử?", options: ["Những gì đã diễn ra trong quá khứ của xã hội loài người.", "Những nhận thức, hiểu biết của con người về quá khứ.", "Khoa học nghiên cứu về sự tương tác của con người với xã hội.", "Sự tưởng tượng của con người về xã hội tương lai."], ans: 3 },
+      { id: "b1_m8", topic: "bai1", type: "mcq", q: "Câu 8. Nội dung nào sau đây phản ánh đúng hiện thực lịch sử?", options: ["Những nhận thức và hiểu biết của con người về quá khứ.", "Những câu chuyện kể hoặc tác phẩm ghi chép về lịch sử.", "Ngành khoa học nghiên cứu về quá khứ của con người.", "Những sự kiện xảy ra trong quá khứ, tồn tại khách quan."], ans: 3 },
+      { id: "b1_m9", topic: "bai1", type: "mcq", q: "Câu 9. Nội dung nào sau đây không phản ánh đúng đặc điểm của hiện thực lịch sử?", options: ["Có trước lịch sử được con người nhận thức", "Không phụ thuộc vào ý muốn của con người", "Có tính duy nhất và không thể thay đổi được.", "Được trình bày theo nhiều cách khác nhau."], ans: 3 },
+      { id: "b1_m10", topic: "bai1", type: "mcq", q: "Câu 10. Nội dung nào sau đây phản ánh đúng đặc điểm của nhận thức lịch sử?", options: ["Nhận thức lịch sử luôn phản ánh đúng hiện thực lịch sử.", "Nhận thức lịch sử không thể tái hiện đầy đủ hiện thực lịch sử.", "Nhận thức lịch sử thường lạc hậu hơn hiện thực lịch sử.", "Nhận thức lịch sử độc lập, khách quan với hiện thực lịch sử."], ans: 1 },
+
+      // --- BÀI 1 ĐÚNG/SAI (1,2,3,4,6) ---
+      { id: "b1_tf1", topic: "bai1", type: "tf", q: "Câu 1. Đọc đoạn tư liệu sau: “Thời phong kiến, vua sai coi việc chép sử, cho nên dẫu thế nào sự chép sử cũng không được tự do, thường có ý thiên vị về nhà vua, thành ra trong sử chỉ cần chép những chuyện quan hệ đến nhà vua, hơn là những quan hệ đến sự tiến hóa của nhân dân trong nước”. (Trần Trọng Kim, Việt Nam sử lược, 2022)", statements: ["Đoạn tư liệu là đoạn trích từ sách “Đại Việt sử lược”", "Trần Trọng Kim khẳng định đối tượng sử học thời cổ - trung đại chủ yếu ghi chép hoạt động của vua, quan, triều đình… ít chú ý đến quần chúng nhân dân.", "Đoạn trích cung cấp tri thức về quan niệm đối tượng sử học phương Đông thời cổ - trung đại.", "Đoạn trích phản ánh việc chép sử của các quan thời xưa chưa chính xác."], ans: [false, true, true, false] },
+      { id: "b1_tf2", topic: "bai1", type: "tf", q: "Câu 2. Đọc đoạn tư liệu sau: Đầu tháng 8 – 1945, quân đội Mĩ ném hai quả bom nguyên tử xuống thành phố Hi – rô – si – ma và Na – ga – xa – ki của Nhật Bản. (SGK Lịch sử 10, Cánh diều, tr. 4)", statements: ["Hiện thực lịch sử là đầu tháng 8 – 1945, quân đội Mĩ ném bom nguyên tử xuống hai thành phố lớn của Nhật Bản.", "Nhận thức “Mỹ ném bom nguyên tử xuống Nhật Bản hạn chế thiệt hại sinh mạng cho các bên tham chiến” có trước sự kiện Mỹ ném bom nguyên tử xuống Nhật Bản.", "Nhận thức “Mỹ không cần thiết phải ném bom nguyên tử. Đó là tội ác chiến tranh” có sau sự kiện Mỹ ném bom nguyên tử xuống Nhật Bản.", "Sự kiện quân đội Mỹ ném bom nguyên tử xuống Nhật Bản được nhận thức giống nhau và khách quan."], ans: [true, false, true, false] },
+      { id: "b1_tf3", topic: "bai1", type: "tf", q: "Câu 3. Đọc đoạn tư liệu sau: Ngày 2/9/1945, tại quảng trường Ba Đình (Hà Nội), Chủ tịch Hồ Chí Minh đọc bản Tuyên ngôn độc lập, khai sinh ra nước VNDCCH...", statements: ["Ngày 2/9/1945, tại quảng trường Ba Đình (Hà Nội), chủ tịch Hồ Chí Minh đọc bản Tuyên ngôn độc lập là hiện thực lịch sử.", "Cách mạng tháng Tám “là kết quả của quá trình kết hợp nhuần nhuyễn những điều kiện chủ quan và khách quan thuận lợi” là lịch sử được con người nhận thức.", "Một trong những nguyên nhân dẫn đến nhận thức về sự kiện cách mạng tháng Tám năm 1945 ở Việt Nam thành công có sự khác nhau là do quan điểm tiếp cận khác nhau.", "Tất cả những nhận thức về sự kiện cách mạng tháng Tám năm 1945 ở Việt Nam thành công đều khách quan, trung thực, phản ánh đúng bản chất sự kiện."], ans: [true, true, true, false] },
+      { id: "b1_tf4", topic: "bai1", type: "tf", q: "Câu 4. Đọc đoạn tư liệu sau: Đại tướng Võ Nguyên Giáp kể lại rằng: “Đứng trước khả năng phải bắt buộc cầm súng đánh thực dân, Bác Hồ sai người đi tìm cuốn Việt Nam sử lược...”", statements: ["Đoạn tư liệu nhấn mạnh quan điểm của Võ Nguyên Giáp về vị trí, tầm quan trọng của bộ môn Lịch sử trong việc giáo dục truyền thống yêu nước cho nhân dân.", "Toàn bộ cuộc chiến đấu của nhân dân ta trong thế kỉ XX chỉ có thể được khôi phục lại qua cuốn Việt Nam sử lược.", "Một trong những chức năng của Sử học được nhắc đến trong đoạn tư liệu trên chính là giúp thế hệ sau có nhiều bài học kinh nghiệm quý báu để chiến đấu chống thực dân.", "Chức năng xã hội của cuốn Việt Nam sử lược được nhắc đến trong đoạn tư liệu chính là “biên soạn mạch lạc về lịch sử nước nhà”."], ans: [true, false, true, false] },
+      { id: "b1_tf6", topic: "bai1", type: "tf", q: "Câu 6. Đọc hai đoạn tư liệu: (1) “Sử để ghi việc, mà việc hay hoặc dở đều dùng làm gương răn cho đời sau”. (2) “Dân ta phải biết sử ta / Cho tường gốc tích nước nhà Việt Nam”.", statements: ["Đoạn tư liệu 1 vừa phản ánh chức năng khoa học, vừa phản ánh chức năng xã hội của Sử học.", "“…việc hay hoặc dở đều dùng làm gương răn cho đời sau” phản ánh nhiệm vụ cung cấp tri thức khoa học của Sử học.", "Ở đoạn tư liệu 2, Hồ Chí Minh khuyến khích nhân dân ta nên tìm hiểu, nghiên cứu về lịch sử nước nhà.", "Ý nghĩa sâu xa của cả hai đoạn tư liệu là đều nhấn mạnh tầm quan trọng của tri thức lịch sử đối với một quốc gia, dân tộc."], ans: [true, false, true, true] },
+
+      // --- BÀI 2 MCQ (1-12) ---
+      { id: "b2_m1", topic: "bai2", type: "mcq", q: "Câu 1. Nội dung nào sau đây phản ánh đúng và đầy đủ về đối tượng nghiên cứu của Sử học?", options: ["Chỉ nghiên cứu về những hoạt động của con người trên lĩnh vực chính trị và quân sự.", "Gồm toàn bộ những hoạt động của con người đã diễn ra từ thời cổ đại đến hiện đại.", "Gồm toàn bộ những hoạt động của con người trong quá khứ, diễn ra trên mọi lĩnh vực.", "Nghiên cứu về những hoạt động của con người từ khi xuất hiện chữ viết đến ngày nay."], ans: 2 },
+      { id: "b2_m2", topic: "bai2", type: "mcq", q: "Câu 2. Một trong những chức năng cơ bản của Sử học là gì?", options: ["Cung cấp đầy đủ tri thức khoa học đã được nghiên cứu để nêu gương.", "Khôi phục hiện thực lịch sử chính xác dựa trên nguồn sử liệu tin cậy.", "Dựng lại biến cố lịch sử dựa vào những hiểu biết của nhà nghiên cứu.", "Khôi phục hiện thực lịch sử dựa trên quan điểm của nhà nghiên cứu."], ans: 1 },
+      { id: "b2_m3", topic: "bai2", type: "mcq", q: "Câu 3. Ý nào sau đây là một trong những nhiệm vụ cơ bản của Sử học?", options: ["Sân khấu hóa tác phẩm sử học.", "Sưu tầm tư liệu truyền khẩu.", "Thành lập cơ quan chép sử.", "Giáo dục và nêu gương."], ans: 3 },
+      { id: "b2_m4", topic: "bai2", type: "mcq", q: "Câu 4. Những hiểu biết của con người về các lĩnh vực liên quan đến lịch sử, thông qua quá trình học tập, khám phá, nghiên cứu và trải nghiệm được gọi là", options: ["tiến trình lịch sử.", "phương pháp lịch sử.", "tri thức lịch sử.", "hiện thực lịch sử."], ans: 2 },
+      { id: "b2_m5", topic: "bai2", type: "mcq", q: "Câu 5. Nội dung nào sau đây phản ánh không đúng sự cần thiết phải học tập lịch sử suốt đời?", options: ["Giúp các dân tộc xóa bỏ hết mọi áp bức và sự bất công trong xã hội.", "Tìm hiểu lịch sử giúp mỗi người mở rộng hiểu biết và đúc kết bài học.", "Đem lại cho mỗi người cơ hội mới trong cuộc sống và nghề nghiệp.", "Tri thức lịch sử rộng lớn và đa dạng, nên cần cập nhật thường xuyên."], ans: 0 },
+      { id: "b2_m6", topic: "bai2", type: "mcq", q: "Câu 6. Để khôi phục lại hiện thực lịch sử về các trận đánh trên sông Bạch Đằng (năm 938, 981 và 1288), các nhà sử học chủ yếu sử dụng thành quả của những ngành khoa học nào sau đây?", options: ["Tự nhiên và công nghệ.", "Trái đất.", "Xã hội và nhân văn.", "Môi trường."], ans: 2 },
+      { id: "b2_m7", topic: "bai2", type: "mcq", q: "Câu 7. Lịch sử cung cấp cho con người những thông tin hữu ích nào sau đây?", options: ["Quá khứ của chính con người và xã hội loài người.", "Quá trình phát triển và tiến bộ của xã hội loài người.", "Quá trình tiến hóa của con người trong lịch sử.", "Quá trình lao động sản xuất và tiến hóa xã hội."], ans: 0 },
+      { id: "b2_m8", topic: "bai2", type: "mcq", q: "Câu 8. Nội dung nào không phải là tác dụng trong việc khám phá và nghiên cứu lịch sử?", options: ["Hiểu biết được những thành tựu và văn minh nhân loại.", "Hiểu biết được những kinh nghiệm quý báu từ lịch sử.", "Rút ra những bài học có giá trị từ lịch sử.", "Tạo ra một kho tàng tri thức cho nhân loại."], ans: 3 },
+      { id: "b2_m9", topic: "bai2", type: "mcq", q: "Câu 9. Tri thức lịch sử không phản ánh vai trò nào sau đây?", options: ["Góp phần bảo tồn và phát huy những giá trị lịch sử.", "Trang bị những hiểu biết sâu sắc hơn về quá khứ.", "Là sơ sở để các cộng đồng cùng chung sống.", "Đặt nền móng cho phát minh về khoa học công nghệ."], ans: 3 },
+      { id: "b2_m10", topic: "bai2", type: "mcq", q: "Câu 10. Nội dung nào sau đây không phải là lí do cần học tập lịch sử suốt đời?", options: ["Cần vận dụng tri thức lịch sử vào cuộc sống.", "Cần bỏ qua quá khứ để hướng tới tương lai.", "Lịch sử còn nhiều bí ẩn cần khám phá.", "Giúp chung ta chung sống với thế giới."], ans: 1 },
+      { id: "b2_m11", topic: "bai2", type: "mcq", q: "Câu 11. Nhận định nào sau đây phản ánh không đúng khi nói đến sự cần thiết của việc học tập, khám phá lịch sử suốt đời?", options: ["Tri thức lịch sử luôn biết đổi và phát triển không ngừng.", "Tri thức lịch sử gắn liền với sự xuất hiện nguồn sử liệu mới.", "Nhận thức về lịch sử mang lại những cơ hội nghề nghiệp mới.", "Nhận thức lịch sử phụ thuộc vào nội dung nghiên cứu."], ans: 3 },
+      { id: "b2_m12", topic: "bai2", type: "mcq", q: "Câu 12. Nội dung nào sau đây không phản ánh ý nghĩa của tri thức lịch sử?", options: ["Giúp con người nhận thức sâu về nguồn cội.", "Giúp con người rút ra kinh nghiệm từ quá khứ.", "Giúp con người có thể thay đổi được quá khứ.", "Giúp con người có thể dự báo được tương lai."], ans: 2 },
+
+      // --- BÀI 2 ĐÚNG/SAI (1-3) ---
+      { id: "b2_tf1", topic: "bai2", type: "tf", q: "Câu 1. Đọc đoạn tư liệu sau về sự cần thiết phải học tập lịch sử suốt đời.", statements: ["Tri thức lịch sử rộng lớn và đa dạng. Muốn hiểu lịch sử đúng đắn cần một quá trình lâu dài.", "Tri thức lịch sử biến đổi và phát triển không ngừng.", "Những nhận thức về lịch sử hôm nay sẽ không thay đổi vào ngày mai.", "Giúp con người mở rộng và cập nhật vốn kiến thức, hoàn thiện và phát triển bản thân"], ans: [true, true, false, true] },
+      { id: "b2_tf2", topic: "bai2", type: "tf", q: "Câu 2. Đọc thông tin tư liệu sau: Tri thức lịch sử có vai trò trang bị những hiểu biết về quá khứ cho cá nhân và xã hội...", statements: ["Trang bị những hiểu biết về quá khứ cho cá nhân và xã hội.", "Góp phần bảo tồn và phát huy những giá trị lịch sử, văn hóa của các cộng đồng.", "Là cơ sở đề các cộng đồng cùng chung sống và phát triển bền vững.", "Chỉ bảo tồn và phát huy giá trị lịch sử, văn hoá của một dân tộc."], ans: [true, true, true, false] },
+      { id: "b2_tf3", topic: "bai2", type: "tf", q: "Câu 3. Đọc thông tin tư liệu sau: Lịch sử cung cấp cho con người những kinh nghiệm quý báu của người xưa...", statements: ["Giúp con người nhận thức sâu sắc về cội nguồn.", "Là nền tảng để tồn tại, giữ gìn và phát huy các giá trị lịch sử, văn hóa.", "Đúc kết và vận dụng thành công bài học trong quá khứ, tránh những sai lầm lặp lại.", "Hiểu biết về cội nguồn, bản sắc là cơ sở để con người hiểu chính mình và thế giới."], ans: [true, true, true, true] },
+
+      // --- BÀI 3 MCQ (1-20) ---
+      { id: "b3_m1", topic: "bai3", type: "mcq", q: "Câu 1. Sử học có mối quan hệ như thế nào với di sản văn hóa?", options: ["Bảo tồn và phát huy giá trị các di sản.", "Bảo tồn và khôi phục các di sản.", "Bảo vệ và lưu giữ các di sản.", "Bảo vệ, khôi phục các di sản."], ans: 0 },
+      { id: "b3_m2", topic: "bai3", type: "mcq", q: "Câu 2. Di tích Chùa Thiên Mụ là di sản văn hóa nào dưới đây?", options: ["Di sản văn hóa phi vật thể.", "Di sản thiên nhiên.", "Di sản văn hóa vật thể.", "Di sản ẩm thực."], ans: 2 },
+      { id: "b3_m3", topic: "bai3", type: "mcq", q: "Câu 3. Hát Xoan là di sản văn hóa nào dưới đây?", options: ["Di sản văn hóa vật thể.", "Di sản thiên nhiên.", "Di sản văn hóa phi vật thể.", "Di sản ẩm thực."], ans: 2 },
+      { id: "b3_m4", topic: "bai3", type: "mcq", q: "Câu 4. Trong bảo tồn và phát huy giá trị của di sản, yêu cầu quan trọng nhất đặt ra là gì?", options: ["Đáp ứng yêu cầu quảng bá hình ảnh về đất nước, con người Việt Nam.", "Phải đảm bảo giá trị lịch sử, văn hóa, khoa học vì sự phát triển bền vững.", "Phục vụ nhu cầu phát triển kinh tế-xã hội.", "Phải đảm bảo giá trị thẩm mĩ của di sản."], ans: 1 },
+      { id: "b3_m5", topic: "bai3", type: "mcq", q: "Câu 5. Việc Sử học cung cấp những thông tin có giá trị và độ tin cậy liên quan đến di sản văn hóa, di sản thiên nhiên có vai trò gì?", options: ["Là cơ sở cho công tác bảo tồn và phát huy giá trị của di sản.", "Định hướng cho việc xây dựng lại di sản.", "Là nền tảng quyết định cho việc quản lí di sản ở các cấp.", "Là sơ sở cho việc đào tạo hướng dẫn viên."], ans: 0 },
+      { id: "b3_m6", topic: "bai3", type: "mcq", q: "Câu 6. Giá trị lịch sử của di sản được giữ gìn thông qua việc", options: ["kiểm kê định kì.", "bảo tồn.", "xây dựng, khai thác.", "trùng tu, làm mới."], ans: 1 },
+      { id: "b3_m7", topic: "bai3", type: "mcq", q: "Câu 7. Trong việc phát triển du lịch, yếu tố nào sau đây có vai trò đặc biệt quan trọng?", options: ["Những giá trị về lịch sử, văn hóa truyền thống.", "Kết quả hoạt động trong quá khứ của ngành du lịch.", "Hoạt động sản xuất của các nhà máy, xí nghiệp.", "Sự đổi mới, xây dựng lại các công trình di sản."], ans: 0 },
+      { id: "b3_m8", topic: "bai3", type: "mcq", q: "Câu 8. Sự phát triển của du lịch sẽ góp phần", options: ["định hướng sự phát triển của Sử học trong tương lai.", "xác định chức năng, nhiệm vụ của khoa học lịch sử.", "cung cấp bài học kinh nghiệm cho các nhà sử học.", "quảng bá lịch sử, văn hóa cộng đồng ra bên ngoài."], ans: 3 },
+      { id: "b3_m9", topic: "bai3", type: "mcq", q: "Câu 9. Các địa danh: Phố cổ Hà Nội, Cố đô Hoa Lư (Ninh Bình), Cố đô Huế, Phố cổ Hội An (Quảng Nam), Vịnh Hạ Long (Quảng Ninh)... có điểm chung gì?", options: ["Có nhiều địa điểm giải trí.", "Có cảnh quan hiện đại, đặc sắc.", "Có dân số đông, thuận lợi cho hoạt động kinh tế và du lịch.", "Có sức hấp dẫn của các yếu tố về lịch sử, văn hóa, cảnh quan."], ans: 3 },
+      { id: "b3_m10", topic: "bai3", type: "mcq", q: "Câu 10. Yếu tố hàng đầu để thúc đẩy sự phát triển du lịch là gì?", options: ["Sức hấp dẫn của các điểm đến - địa danh.", "Các địa điểm phải có dân cư đông đúc.", "Phải có nhiều địa điểm vui chơi, giải trí.", "Có hướng dẫn viên du lịch cho mọi người."], ans: 0 },
+      { id: "b3_m11", topic: "bai3", type: "mcq", q: "Câu 11. Điều cốt lõi trong hoạt động bảo tồn di sản là phải đảm bảo tính", options: ["kế thừa.", "nguyên trạng.", "tái tạo.", "nhân tạo."], ans: 1 },
+      { id: "b3_m12", topic: "bai3", type: "mcq", q: "Câu 12. Tổ chức quốc tế nào sao đây ghi danh, công nhận các danh mục di sản văn hóa thế giới?", options: ["ASEAN.", "NATO.", "UNESCO.", "WTO."], ans: 2 },
+      { id: "b3_m13", topic: "bai3", type: "mcq", q: "Câu 13. Ngành nào sao đây đã góp phần thúc đẩy việc bảo vệ di sản văn hóa, di tích lịch sử của các quốc gia?", options: ["Du lịch.", "Kiến trúc.", "Kinh tế.", "Dịch vụ."], ans: 0 },
+      { id: "b3_m14", topic: "bai3", type: "mcq", q: "Câu 14. Di dản văn hóa được bảo tồn và phát huy giá trị của mình sẽ góp phần phát triển", options: ["kinh tế - chính trị.", "kinh tế - văn hóa.", "kinh tế - xã hội.", "chính trị - xã hội."], ans: 2 },
+      { id: "b3_m15", topic: "bai3", type: "mcq", q: "Câu 15. Nội dung nào sao đây không phải là vai trò của du lịch trong việc bảo tồn di tích lịch sử và văn hóa?", options: ["Đề xuất giải pháp bảo tồn và phát triển.", "Quảng bá lịch sử, văn hóa cộng đồng.", "Kết nối, nâng cao vị thế của ngành du lịch, lịch sử.", "Góp phần ổn định an ninh chính trị của quốc gia."], ans: 3 },
+      { id: "b3_m16", topic: "bai3", type: "mcq", q: "Câu 16. Một trong những cơ sở khoa học để bảo tồn và phát huy giá trị di sản là", options: ["giá trị lịch sử, văn hóa.", "giá trị kinh tế, thương mại.", "giá trị kinh tế - xã hội.", "giá trị lịch sử, địa lí."], ans: 0 },
+      { id: "b3_m17", topic: "bai3", type: "mcq", q: "Câu 17. Nội dung nào sao đây không phải là vai trò của Sử học với việc bảo tồn phát huy giá trị di sản văn hóa, thiên nhiên?", options: ["Nghiên cứu hình thành, phát triển của di sản.", "Xác định vị trí, vai trò, ý nghĩa của di sản.", "Cung cấp thông tin phục vụ bảo tồn, phát huy di sản.", "Hoạch định chiến lược bảo tồn, phát huy di sản."], ans: 3 },
+      { id: "b3_m18", topic: "bai3", type: "mcq", q: "Câu 18. Căn cứ vào yếu tố nào để đề ra chính sách, biện pháp phù hợp trong việc bảo vệ, bảo tồn và phát huy giá trị của di sản?", options: ["Yếu tố địa lí.", "Yếu tố tự nhiên.", "Phân loại di sản.", "Giá trị di sản."], ans: 2 },
+      { id: "b3_m19", topic: "bai3", type: "mcq", q: "Câu 19. Điểm giống nhau cơ bản của di sản văn hóa vật thể và di sản văn hóa phi vật thể là", options: ["sản phẩm vật chất, tinh thần có giá trị lịch sử, văn hóa, khoa học.", "sản phẩm vật chất có giá trị lịch sử, văn hóa, khoa học.", "sản phẩm tinh thần có giá trị lịch sử, văn hóa, khoa học.", "gắn với cộng đồng hoặc cá nhân có giá trị lịch sử, văn hóa, khoa học."], ans: 0 },
+      { id: "b3_m20", topic: "bai3", type: "mcq", q: "Câu 20. Hiện nay, giải pháp cấp bách hàng đầu trong việc bảo tồn và phát huy giá trị di sản văn hóa là gì?", options: ["Tuyên truyền, giáo dục ý thức bảo tồn di sản.", "Tăng cường đầu tư cơ sở vật chất hiện đại.", "Tăng cường các biện pháp bảo vệ di sản.", "Xử lý nghiêm về vi phạm các giá trị di sản."], ans: 0 },
+
+      // --- BÀI 3 ĐÚNG/SAI (1-6) ---
+      { id: "b3_tf1", topic: "bai3", type: "tf", q: "Câu 1. Đọc đoạn tư liệu về Dân ca quan họ (SGK Lịch sử 10, Cánh diều, tr.13).", statements: ["Dân ca quan họ là một loại hình di sản văn hóa phi vật thể của Việt Nam đã được UNESCO ghi danh.", "Giá trị của dân ca Quan họ đã được xác định đúng và được phát huy nhờ những nghiên cứu của Sử học.", "Việc phát triển các làng quan họ, các câu lạc bộ Dân ca Quan họ là một thành công của công tác bảo tồn và phát huy giá trị di sản.", "Việc quảng bá hình ảnh, giá trị của Dân ca Quan họ trong cả nước và ra nước ngoài là nhiệm vụ duy nhất của những nhà nghiên cứu Sử học."], ans: [true, true, true, false] },
+      { id: "b3_tf2", topic: "bai3", type: "tf", q: "Câu 2. Đọc đoạn tư liệu về du lịch di sản Việt Nam (SGK Lịch sử 10, Cánh diều, tr.15).", statements: ["Đoạn tư liệu cung cấp thông tin về vai trò của Sử học đối với công tác bảo tồn và phát huy giá trị của di sản văn hóa.", "Các di tích lịch sử - văn hóa là một trong những nguồn tài nguyên du lịch quý giá giúp Việt Nam được bình chọn là “Điểm đến hàng đầu châu Á về di sản, ẩm thực và văn hóa” năm 2020.", "Phố cổ (Hà Nội), Cố đô Hoa Lư (Ninh Bình), Phố cổ Hội An (Quảng Nam), Vịnh Hạ Long (Quảng Ninh) đều là các di tích lịch sử - văn hóa có sức hấp dẫn của nước ta.", "Các di sản văn hóa, di sản thiên nhiên của nước ta được chính phủ và chính quyền địa phương quan tâm kết hợp bảo tồn và khai thác khoa học thông qua các hoạt động quảng bá và du lịch."], ans: [false, true, false, true] },
+      { id: "b3_tf3", topic: "bai3", type: "tf", q: "Câu 3. Đọc đoạn tư liệu về Khu di tích trung tâm Hoàng thành Thăng Long.", statements: ["Trung tâm Hoàng thành Thăng Long là di tích lịch sử - cách mạng của nước ta đã được UNESCO ghi danh.", "Hoàng thành Thăng Long được hình thành vào thế kỉ XI và trở thành kinh đô của nước Đại Việt trong suốt các triều đại Lý, Trần, Hậu Lê, Nguyễn.", "Khu di tích trung tâm Hoàng thành Thăng Long trở thành một địa điểm du lịch nổi tiếng của Hà Nội nhờ sức hút của giá trị lịch sử, văn hóa lâu đời gắn với kinh thành hơn 1000 năm tuổi.", "Không chỉ phát triển du lịch, khu di tích trung tâm Hoàng thành Thăng Long còn là một nguồn sử liệu quan trọng để nghiên cứu về văn minh Đại Việt."], ans: [false, false, true, true] },
+      { id: "b3_tf4", topic: "bai3", type: "tf", q: "Câu 4. Đọc đoạn tư liệu về Di sản lịch sử - văn hóa (SGK Lịch sử 10, Chân trời sáng tạo, tr.14).", statements: ["Bảo tồn và phát huy giá trị của các di tích, di sản là hoạt động lưu giữ, bảo vệ và lan tỏa các giá trị những di sản của thế hệ trước để lại.", "Trách nhiệm bảo tồn và phát huy giá trị của các di sản thuộc về hai đối tượng là các cấp chính quyền và những nhà nghiên cứu lịch sử, văn hóa.", "Việc bảo tồn và phát huy giá trị của các di tích, di sản là việc làm quan trọng, cần thiết, vì đây là cách duy nhất để có thể quảng bá hình ảnh đất nước và con người Việt Nam ra thế giới.", "Bảo tồn và phát huy giá trị của các di tích, di sản không chỉ có ý nghĩa giáo dục mà còn mang lại giá trị kinh tế - xã hội to lớn."], ans: [true, false, false, true] },
+      { id: "b3_tf5", topic: "bai3", type: "tf", q: "Câu 5. Đọc đoạn tư liệu về mối quan hệ tương tác hai chiều giữa du lịch và di sản (SGK Kết nối tri thức, tr.20).", statements: ["Nội dung chủ đạo của đoạn tư liệu đề cập đến vai trò của du lịch đối với công tác bảo tồn di tích lịch sử, di tích văn hóa.", "Du lịch văn hóa là loại hình phổ biến của ngành du lịch, dựa vào nguồn tài nguyên quan trọng là các di tích lịch sử - văn hóa.", "Sự phát triển của du lịch là nguyên nhân duy nhất khiến các cấp chính quyền và nhân dân quan tâm đến việc bảo tồn và phát huy giá trị của các di tích, di sản.", "Sự phát triển của ngành du lịch và việc bảo vệ các di tích, di sản có quan hệ tỉ lệ nghịch với nhau."], ans: [true, true, false, false] },
+      { id: "b3_tf6", topic: "bai3", type: "tf", q: "Câu 6. Đọc Tư liệu 1 (Luật du lịch năm 2010) và Tư liệu 2 (Di sản độc đáo của châu Âu).", statements: ["Điểm chung của cả hai đoạn tư liệu trên là đều đề cập đến giá trị của lịch sử - văn hóa phục vụ cho sự phát triển của ngành du lịch.", "Luật du lịch Việt Nam năm 2010 quy định tài nguyên du lịch văn hóa bao gồm cả di sản văn hóa vật thể và phi vật thể.", "Theo quy định của Luật du lịch Việt Nam năm 2010 thì chùa Bái Đính (Ninh Bình), chùa Tam Chúc (Hà Nam) có thể được xếp vào tài nguyên du lịch văn hóa.", "Theo tác giả Phơxt Glô – bơn Vi – da, tài nguyên du lịch văn hóa chiếm tỉ trọng gần như tuyệt đối trong giá trị du lịch ở châu Âu."], ans: [true, true, true, false] },
+
+      // --- BÀI 4 MCQ (1-10, 12-15) ---
+      { id: "b4_m1", topic: "bai4", type: "mcq", q: "Câu 1. Ý nào sau đây phản ánh đúng khái niệm văn minh?", options: ["Văn minh là tổng thể những giá trị vật chất và tinh thần do con người sáng tạo ra trong quá trình lịch sử.", "Văn minh là tổng thể những giá trị vật chất và tinh thần gắn liền với lịch sử loài người.", "Văn minh là tổng thể những giá trị vật chất và tinh thần do con người sáng tạo ra từ khi con người xuất hiện trên trái đất.", "Văn minh là trạng thái tiến bộ cả về giá trị vật chất và tinh thần của xã hội loài người."], ans: 3 },
+      { id: "b4_m2", topic: "bai4", type: "mcq", q: "Câu 2. Những yếu tố cơ bản nào có thể giúp xác định một nền văn hóa bước sang thời kì văn minh?", options: ["Có chữ viết, nhà nước ra đời.", "Có con người xuất hiện.", "Có công cụ lao động bằng sắt xuất hiện.", "Xây dựng các công trình kiến trúc."], ans: 0 },
+      { id: "b4_m3", topic: "bai4", type: "mcq", q: "Câu 3. Văn hóa và văn minh đều là những giá trị", options: ["vật chất và tinh thần do con người sáng tạo ra kể từ khi có chữ viết và nhà nước.", "vật chất và tinh thần do con người sáng tạo ra trong tiến trình lịch sử.", "vật chất và tinh thần do con người sáng tạo ra trong giai đoạn phát triển thấp của xã hội.", "giá trị tinh thần do con người sáng tạo ra từ khi con người xuất hiện đến nay."], ans: 1 },
+      { id: "b4_m4", topic: "bai4", type: "mcq", q: "Câu 4. Một trong những ý nghĩa của chữ viết Ai Cập thời kì cổ đại là", options: ["phản ánh trình độ tư duy cao của cư dân Ai Cập.", "cơ sở của chữ tượng hình sau này.", "cơ sở để cư dân Ai Cập giỏi về hình học.", "biểu hiện cao của tính chuyên chế."], ans: 0 },
+      { id: "b4_m5", topic: "bai4", type: "mcq", q: "Câu 5. Thành tựu về lĩnh vực nào sau đây của văn minh Ai Cập thời kì cổ đại đã được ứng dụng hiệu quả trong việc xây dựng Kim tự tháp?", options: ["Tôn giáo, tín ngưỡng.", "Toán học.", "Kĩ thuật ướp xác.", "Chữ viết."], ans: 1 },
+      { id: "b4_m6", topic: "bai4", type: "mcq", q: "Câu 6. Nội dung nào sau đây phản ánh đúng ý nghĩa của Nho giáo?", options: ["Là đóng góp lớn của nhân dân Trung Hoa đối với văn minh phương Tây.", "Là cơ sở lí luận và tư tưởng của chế độ quân chủ ở Trung Hoa.", "Thể hiện trình độ tư duy cao, lưu giữ thông tin lớn.", "Cơ sở cho sự phát triển của khoa học kĩ thuật hiện đại."], ans: 1 },
+      { id: "b4_m7", topic: "bai4", type: "mcq", q: "Câu 7. Phát minh về kĩ thuật nào sau đây của người Trung Hoa có ảnh hưởng lớn đến sự phát triển của ngành hàng hải?", options: ["La bàn.", "Thuốc súng.", "Kĩ thuật in.", "Làm giấy."], ans: 0 },
+      { id: "b4_m8", topic: "bai4", type: "mcq", q: "Câu 8. Lĩnh vực nào sau đây của nền văn minh Ấn Độ thời kì cổ - trung đại có ảnh hưởng lớn đến Việt Nam?", options: ["Y học.", "Văn học.", "Kiến trúc, điêu khắc.", "Sử học."], ans: 2 },
+      { id: "b4_m9", topic: "bai4", type: "mcq", q: "Câu 9. Một trong những ý nghĩa của các công trình kiến trúc và điêu khắc của nền văn minh Ấn Độ thời kì cổ - trung đại là", options: ["thể hiện sự ảnh hưởng của tôn giáo đến nghệ thuật.", "có ảnh hưởng lớn đế văn minh thời Phục hưng.", "phản ánh Hin-đu giáo là tư tưởng chính thống của Ấn Độ.", "phản ánh tư tưởng độc tôn của Phật giáo."], ans: 0 },
+      { id: "b4_m10", topic: "bai4", type: "mcq", q: "Câu 10. Đặc điểm chung của nền văn minh Ai Cập, Ấn Độ và Trung Hoa thời kì cổ - trung đại là gì?", options: ["Theo chế độ quân chủ chuyên chế.", "Hình thành gắn với các dòng sông lớn.", "Xây dựng được nhiều kim tự tháp.", "Xây dựng được các Vạn lí trường thành."], ans: 1 },
+      { id: "b4_m12", topic: "bai4", type: "mcq", q: "Câu 12. Một trong những thành tựu về văn minh Ai Cập, Ấn Độ và Trung Hoa cổ - trung đại là", options: ["sáng tạo ra chữ viết của riêng mình.", "phát minh ra thuốc súng và chữ số 0.", "kĩ thuật ướp xác và xây dựng kim tự tháp.", "xây dựng được lăng Ta-giơ-ma-han."], ans: 0 },
+      { id: "b4_m13", topic: "bai4", type: "mcq", q: "Câu 13. Những nền văn minh nào ở phương Đông vào thời cổ đại vẫn tiếp tục phát triển thời kỳ trung đại?", options: ["Văn minh May-a và văn minh In-ca.", "Văn minh Ấn Độ và văn minh Trung Hoa.", "Văn minh Hy Lạp và văn minh La Mã.", "Văn minh A-dơ-tếch và văn minh In-ca."], ans: 1 },
+      { id: "b4_m14", topic: "bai4", type: "mcq", q: "Câu 14. Những chủ dân đầu tiên xây dựng nền văn minh Trung Hoa cổ đại là", options: ["người Hoa - Hạ.", "người Việt.", "người Đra-vi-đa.", "người Mãn."], ans: 0 },
+      { id: "b4_m15", topic: "bai4", type: "mcq", q: "Câu 15. Vì sao các nền văn minh ở phương Đông ra đời sớm, khoảng nửa sau thiên niên kỉ thứ IV TCN?", options: ["Vì phương Đông là nơi phát sinh nguồn gốc loài người.", "Có khí hậu nhiệt đới gió mùa, thích hợp trồng cây lúa nước.", "Có đường bờ biển dài, thuận lợi để buôn bán đường biển phát triển.", "Đất đai màu mở, phì nhiêu, thuận lợi để phát triển nông nghiệp."], ans: 3 },
+
+      // --- BÀI 4 ĐÚNG/SAI (1,2,3,5,6,7) ---
+      { id: "b4_tf1", topic: "bai4", type: "tf", q: "Câu 1. Đọc đoạn tư liệu về chữ viết Ai Cập, Lưỡng Hà và Trung Quốc cổ đại.", statements: ["Chữ giáp cốt là một thành tựu về văn học của người Trung Quốc thời cổ đại.", "Người Ai Cập, người Lưỡng Hà và người Trung Quốc đều sáng tạo ra được chữ viết riêng của mình.", "Chữ viết của người Ai Cập, Lưỡng Hà và Trung Quốc thời cổ đại lúc đầu được viết trên các chất liệu giấy khác nhau.", "Hiện nay, các nhà khảo cổ học đã phát hiện được rất nhiều chữ giáp cốt và các tác phẩm văn học đồ sộ viết bằng chữ giáp cốt."], ans: [false, true, false, false] },
+      { id: "b4_tf2", topic: "bai4", type: "tf", q: "Câu 2. Đọc đoạn tư liệu về văn tự giáp cốt (lặp lại trong đề cương).", statements: ["Chữ giáp cốt là một thành tựu về văn học của người Trung Quốc thời cổ đại.", "Người Ai Cập, người Lưỡng Hà và người Trung Quốc đều sáng tạo ra được chữ viết riêng của mình.", "Chữ viết của người Ai Cập, Lưỡng Hà và Trung Quốc thời cổ đại lúc đầu được viết trên các chất liệu giấy khác nhau.", "Hiện nay, các nhà khảo cổ học đã phát hiện được rất nhiều chữ giáp cốt và các tác phẩm văn học đồ sộ viết bằng chữ giáp cốt."], ans: [false, true, false, false] },
+      { id: "b4_tf3", topic: "bai4", type: "tf", q: "Câu 3. Cho bảng dữ kiện về một số thành tựu của các nền văn minh phương Đông cổ - trung đại.", statements: ["Cư dân Ai Cập cổ đại viết chữ tượng hình trên mai rùa hoặc xương thú", "Ấn Độ và Trung Quốc là quê hương của một số tôn giáo được truyền ra bên ngoài.", "Các công trình kiến trúc của cư dân phương Đông thời cổ đại gắn liền với thành tựu của khoa học tự nhiên.", "Trong thời cổ đại, cả ba nền văn minh (Ai Cập, Ấn Độ, Trung Hoa) đều có ảnh hưởng đến văn hóa Việt Nam"], ans: [false, true, true, false] },
+      { id: "b4_tf5", topic: "bai4", type: "tf", q: "Câu 5. Cho bảng dữ kiện về chữ viết và tư tưởng - tôn giáo của Ấn Độ và Trung Hoa.", statements: ["Ấn Độ và Trung Hoa vừa là quê hương của một số tôn giáo lớn, vừa là nơi du nhập và phát triển tôn giáo từ bên ngoài.", "Khác với văn minh Trung Hoa, văn minh Ấn Độ là một nền văn minh mang đậm tính tôn giáo huyền bí và khép kín.", "Chữ viết của cư dân Ấn Độ và Trung Hoa đều có ảnh hưởng đến chữ viết của cư dân một số nước ở khu vực châu Á.", "Từ loại hình chữ viết cổ nhất, cư dân Ấn Độ và Trung Hoa đều có sự chỉnh lý và phát triển chữ viết của mình ngày càng hoàn thiện."], ans: [true, false, true, true] },
+      { id: "b4_tf6", topic: "bai4", type: "tf", q: "Câu 6. Đọc đoạn dữ liệu về văn hóa và văn minh.", statements: ["Văn minh là trạng thái tiến hoá, phát triển cao của nền văn hoá qua một quá trình lịch sử - văn hoá lâu dài.", "Chữ viết là một trong những tiêu chí đánh dấu con người bước vào thời đại văn minh.", "Văn minh là tổng thể những giá trị vật chất, tinh thần của xã hội, hay của một nhóm người.", "Văn minh ra đời trước, phát triển đến trình độ nào đó thì văn hóa ra đời."], ans: [true, true, false, false] },
+      { id: "b4_tf7", topic: "bai4", type: "tf", q: "Câu 7. Đọc đoạn dữ liệu về mối quan hệ giữa văn hóa và văn minh.", statements: ["Văn hoá là tổng thể những giá trị vật chất do con người sáng tạo ra trong lịch sử.", "Văn hóa ra đời trước, phát triển đến trình độ nào đó thì văn minh ra đời.", "Văn hoá mang nét đặc trưng cho bản sắc riêng của một cộng đồng người.", "Văn minh ra đời trước, phát triển đến trình độ nào đó thì văn háo ra đời. Văn minh ra đời sẽ thúc đẩy văn hoá phát triển."], ans: [false, true, true, false] },
+
+      // --- BÀI 5 MCQ (1,3-8,10-30) ---
+      { id: "b5_m1", topic: "bai5", type: "mcq", q: "Câu 1. Hệ chữ cái La-tinh là thành tựu của", options: ["cư dân Hy Lạp cổ đại.", "cư dân La Mã cổ đại.", "cư dân Ấn Độ cổ đại.", "cư dân Trung Quốc cổ đại"], ans: 1 },
+      { id: "b5_m3", topic: "bai5", type: "mcq", q: "Câu 3. Logo của tổ chức UNESCO được lấy cảm hứng từ công trình kiến trúc nổi tiếng nào?", options: ["Đền Pác-tê-nông.", "Kim tự tháp Ai Cập.", "Vườn treo Ba-bi-lon.", "Tượng nữ thần tự do."], ans: 0 },
+      { id: "b5_m4", topic: "bai5", type: "mcq", q: "Câu 4. “Hãy cho tôi một điểm tựa tôi sẽ nhấc bổng Trái Đất lên”, là câu nói của ai?", options: ["Ác-si-mét.", "Ta-lét.", "Tu-xi-đít.", "A-ri-xtốt"], ans: 0 },
+      { id: "b5_m5", topic: "bai5", type: "mcq", q: "Câu 5. Chữ Quốc ngữ ở Việt Nam hiện nay đã sử dụng các kí tự thuộc hệ thống chữ viết nào?", options: ["Chữ Hán.", "Chữ Phạn.", "Chữ hình nêm.", "Chữ La-tinh."], ans: 3 },
+      { id: "b5_m6", topic: "bai5", type: "mcq", q: "Câu 6. Người Hy Lạp và người La Mã sáng tạo ra loại lịch nào?", options: ["Âm lịch", "Dương lịch", "Phật lịch.", "Lịch vạn sự"], ans: 1 },
+      { id: "b5_m7", topic: "bai5", type: "mcq", q: "Câu 7. Hai bộ sử thi nổi tiếng của cư dân Hy Lạp cổ đại là", options: ["I-li-át và Ô-đi-xê.", "Đăm săn và Gin-ga-mét.", "Ra-ma-ya-na và Ma-ha-bha-ra-ta.", "Ram-ma Khiên và Riêm-kê"], ans: 0 },
+      { id: "b5_m8", topic: "bai5", type: "mcq", q: "Câu 8. Những đại diện tiêu biểu của trường phái triết học duy vật ở Hy Lạp và La Mã thời cổ đại là", options: ["Ta-lét; Hê-ra-clit,…", "A-rít-xtốt; Xô-crat,…", "Pờ-la-tông; Ta-lét,…", "Hê-ra-clit; Xô-crat,…"], ans: 0 },
+      { id: "b5_m10", topic: "bai5", type: "mcq", q: "Câu 10. Về lịch pháp và thiên văn học, cư dân Hy Lạp và La mã cổ đại đã biết làm lịch dựa theo sự chuyển động của", options: ["Trái đất quanh Mặt Trăng.", "Mặt Trăng quanh Mặt Trời.", "Mặt Trời quanh Trái Đất.", "Trái Đất quanh Mặt Trời."], ans: 3 },
+      { id: "b5_m11", topic: "bai5", type: "mcq", q: "Câu 11. Công trình kiến trúc nào sau đây không phải là thành tựu của cư dân Hy Lạp và La Mã cổ đại?", options: ["Đền Pác-tê-nông.", "Đấu trường Cô-li-dê.", "Lăng Ta-giơ Ma-han.", "Khải hoàn môn"], ans: 2 },
+      { id: "b5_m12", topic: "bai5", type: "mcq", q: "Câu 12. Đại hội thể thao nổi tiếng ở Hy Lạp cổ đại là", options: ["Ôlimpic.", "World cup.", "Asian Games.", "Copa America."], ans: 0 },
+      { id: "b5_m13", topic: "bai5", type: "mcq", q: "Câu 13. Trong Đại hội thể thao Olimpic ở Hy Lạp cổ đại, những người chiến thắng sẽ nhận được phần thưởng là “vòng nguyệt quế” được tết từ cành và lá của loại cây nào?", options: ["Cây nguyệt quế.", "Cây nho.", "Cây ô-liu.", "cây thường xuân."], ans: 0 },
+      { id: "b5_m14", topic: "bai5", type: "mcq", q: "Câu 14. Lĩnh vực nổi bật của khoa học thời Phục hưng là gì?", options: ["Thiên văn học.", "Vật lí học.", "Khảo cổ học.", "Sinh vật học"], ans: 0 },
+      { id: "b5_m15", topic: "bai5", type: "mcq", q: "Câu 15. Phong trào văn hóa Phục hưng là cuộc đấu tranh công khai của giai cấp tư sản chống lại chế độ phong kiến trên lĩnh vực nào?", options: ["Văn hóa, tư tưởng.", "Giáo dục.", "Quân sự", "Kinh tế"], ans: 0 },
+      { id: "b5_m16", topic: "bai5", type: "mcq", q: "Câu 16. Phong trào văn hóa Phục hưng lên án trực tiếp đối tượng nào?", options: ["Giai cấp tư sản.", "Nông dân và thợ thủ công.", "Giáo hội Thiên chúa giáo.", "Quý tộc tư sản hóa"], ans: 2 },
+      { id: "b5_m17", topic: "bai5", type: "mcq", q: "Câu 17. Trào lưu tư tưởng nổi bật ở Tây Âu thời Phục hưng là", options: ["chủ nghĩa nhân văn.", "chủ nghĩa hiện thực.", "chủ nghĩa lãng mạn.", "chủ nghĩa dân tộc cực đoan"], ans: 0 },
+      { id: "b5_m18", topic: "bai5", type: "mcq", q: "Câu 18. Phong trào văn hóa Phục hưng diễn ra đầu tiên tại thành phố nào?", options: ["Phờ-lo-ren (I-ta-li-a).", "Rô-ma (I-ta-li-a).", "Mi-lan (I-ta-li-a).", "Vơ-ni-dơ (I-ta-li-a)"], ans: 0 },
+      { id: "b5_m19", topic: "bai5", type: "mcq", q: "Câu 19. Các nhà văn hóa Phục hưng đã tiếp thu và muốn khôi phục lại những giá trị của nền văn minh nào?", options: ["Văn minh Ai Cập cổ đại.", "Văn minh Trung Quốc cổ - trung đại.", "Văn minh Lưỡng Hà cổ đại.", "Văn minh Hy Lạp - La Mã cổ đại"], ans: 3 },
+      { id: "b5_m20", topic: "bai5", type: "mcq", q: "Câu 20. Văn minh thời Phục hưng đề cao điều gì?", options: ["Giáo lí của Thiên Chúa giáo.", "Uy quyền và tính chuyên chế của các vị vua.", "Giá trị con người và quyền tự do cá nhân.", "Vai trò quan trọng của Giáo hội Thiên Chúa"], ans: 2 },
+      { id: "b5_m21", topic: "bai5", type: "mcq", q: "Câu 21. Nền văn hóa cổ đại Hi Lạp và La Mã hình thành và phát triển không dựa trên cở sở nào sau đây?", options: ["Nghề nông trồng lúa nước.", "Nền sản xuất thủ công nghiệp phát triển cao.", "Hoạt động thương mại rất phát đạt.", "Thể chế dân chủ tiến bộ."], ans: 0 },
+      { id: "b5_m22", topic: "bai5", type: "mcq", q: "Câu 22. Nội dung nào dưới đây phản ánh đúng nhất ý nghĩa to lớn những cống hiến về khoa học, kĩ thuật của người Hy Lạp – La Mã cổ đại?", options: ["Đặt nền tảng cho sự phát triển mạnh mẽ của các ngành khoa học, kĩ thuật của thế giới sau này.", "Là cơ sở để các nhà khoa học có tên tuổi phát huy tài năng của mình cống hiến cho nhân loại.", "Từ đây những hiểu biết có từ hàng ngàn năm trước mới thực sự trở thành ngành khoa học.", "Mở ra những hiểu biết mới về tri thức mà trước đây con người chưa biết hoặc còn mơ hồ."], ans: 0 },
+      { id: "b5_m23", topic: "bai5", type: "mcq", q: "Câu 23. Hai nền văn minh cổ đại phương Đông và văn minh cổ đại phương Tây đều", options: ["đạt được nhiều thành tựu rực rỡ trên nhiều lĩnh vực và có độ chính xác cao.", "đạt được nhiều thành tựu và để lại những giá trị lớn cho nền văn minh nhân loại.", "thể hiện sự sáng tạo của con người trong lĩnh vực toán học là vốn quý nhất.", "bắt nguồn từ những lưu vực sông lớn với nghề nông nghiệp là chủ yếu."], ans: 1 },
+      { id: "b5_m24", topic: "bai5", type: "mcq", q: "Câu 24. Phong trào Văn hóa Phục hưng có tác dụng đích thực gì đối với châu Âu thời hậu kỳ Trung đại?", options: ["Cổ vũ và mở đường cho văn minh Tây Âu phát triển cao hơn sau này.", "Cổ vũ và mở đường cho văn hóa phương Tây phát triển cao hơn sau này.", "Cổ vũ và mở đường cho văn hóa I-ta-li-a phát triển mạnh mẽ.", "Cổ vũ và mở đường cho văn hóa Đức phát triển cao hơn."], ans: 0 },
+      { id: "b5_m25", topic: "bai5", type: "mcq", q: "Câu 25. Vì sao phong trào Văn hóa Phục hưng được đánh giá là một “Cuộc cách mạng tiến bộ vĩ đại”?", options: ["Là cuộc đấu tranh công khai đầu tiên giai cấp tư sản chống thế lực phong kiến suy tàn.", "Mở ra những vùng đất mới, con đường mới và những dân tộc mới.", "Thị trường thế giới được mở rộng, thúc đẩy hàng hải quốc tế phát triển.", "Thúc đẩy quá trình khủng hoảng, tan rã của chủ nghĩa tư bản ở châu Âu."], ans: 0 },
+      { id: "b5_m26", topic: "bai5", type: "mcq", q: "Câu 26. Nội dung nào lí giải không đúng nguyên nhân khiến Italia trở thành quê hương của phong trào văn hóa Phục hưng?", options: ["Italia là quê hương của nền văn minh Rô-ma cổ đại do đó còn lưu giữ được nhiều di sản văn hóa.", "Sự phát triển về kinh tế ở Italia đã tạo điều kiện vật chất cho những tiến bộ của tri thức và nghệ thuật.", "Tại một số thành thị của Italia, giai cấp tư sản nắm chính quyền và tích cực ủng hộ cuộc đấu tranh chống Giáo hội Cơ Đốc.", "Italia là nơi giao thoa của các nền văn hóa Đông - Tây, có điều kiện tiếp thu những trào lưu văn hóa mới."], ans: 3 },
+      { id: "b5_m27", topic: "bai5", type: "mcq", q: "Câu 27. Phong trào văn hóa Phục hưng được đánh giá là", options: ["một cuộc cách mạng trên lĩnh vực văn hóa, tư tưởng của tầng lớp quý tộc và tăng lữ.", "cuộc đấu tranh trên lĩnh vực văn hóa, tư tưởng của tầng lớp quý tộc chống lại giai cấp tư sản đang lên.", "bước tiến kì diệu của văn minh phương Tây sau gần một ngàn năm chìm đắm trong “đêm trường trung cổ”.", "cuộc cách mạng văn hóa, có ý nghĩa mở đường cho sự phát triển của văn minh phương Đông ở những thế kỉ sau đó."], ans: 2 },
+      { id: "b5_m28", topic: "bai5", type: "mcq", q: "Câu 28. Nội dung nào dưới đây không phản ánh đúng điểm khác biệt về cơ sở hình thành văn minh Hy Lạp – La Mã cổ đại so với nền văn minh cổ đại phương Đông?", options: ["Cư dân của các quốc gia cổ tập trung ven lưu vực các con sông lớn.", "Cư dân các quốc gia cổ tập trung trên các bán đảo thuộc Nam Âu.", "Ngành kinh tế chủ đạo của cư dân cổ là thủ công nghiệp và thương nghiệp.", "Cư dân cổ xây dựng nên các nhà nước đầu tiên theo thể chế cộng hòa dân chủ chủ nô."], ans: 0 },
+      { id: "b5_m29", topic: "bai5", type: "mcq", q: "Câu 29. Tạo sao nền sản xuất nông nghiệp ở phương Tây cổ đại không thể phát triển được như ở phương Đông cổ đại?", options: ["Các quốc gia cổ đại phương Tây hình thành ở ven Địa Trung Hải.", "Phần lớn lãnh thổ là núi và cao nguyên, đất đai khô rắn, rất khó canh tác.", "Khí hậu ở đây khắc nghiệt không thuận lợi cho sản xuất nông nghiệp.", "Sản xuất nông nghiệp không đem lại nguồn lợi lớn bằng thủ công nghiệp và buôn bán."], ans: 1 },
+      { id: "b5_m30", topic: "bai5", type: "mcq", q: "Câu 30. So với nền văn hóa cổ đại phương Đông thì nền văn hóa cổ đại phương Tây được đánh giá là", options: ["có nhiều nhà khoa học lớn và có nhiều lĩnh vực được nghiên cứu hơn.", "tất cả các lĩnh vực văn hóa đều đạt trình độ hoàn hảo và có giá trị cao.", "hình thành muộn hơn nhưng có tính chính xác và hiểu biết cao hơn.", "đều hình thành cùng thời gian nhưng văn hóa phương Đông phát triển cao hơn."], ans: 2 },
+
+      // --- BÀI 5 ĐÚNG/SAI (1-2) ---
+      { id: "b5_tf1", topic: "bai5", type: "tf", q: "Câu 1. Đọc đoạn tư liệu về Phong trào Phục hưng (Renaissance).", statements: ["Phong trào Phục hưng chủ yếu giới hạn trong lĩnh vực hội họa và kiến trúc.", "Ý là được coi là cái nôi của phong trào Phục hưng.", "Tư tưởng nhân văn trong phong trào Phục hưng chịu ảnh hưởng từ văn minh Hy Lạp - La Mã cổ đại.", "Phong trào Phục hưng chịu ảnh hưởng mạnh mẽ từ văn minh phương Đông."], ans: [false, true, true, false] },
+      { id: "b5_tf2", topic: "bai5", type: "tf", q: "Câu 2. Đọc đoạn tư liệu về Văn minh Hy Lạp - La Mã cổ đại.", statements: ["Nền dân chủ Athens và hệ thống luật pháp La Mã đều có ảnh hưởng lâu dài đến chính trị hiện đại.", "Văn minh Hy Lạp - La Mã cổ đại là cơ sở của nền văn hóa châu Âu hiện đại.", "Thành tựu văn học và triết học của Hy Lạp - La Mã chủ yếu phục vụ mục đích quân sự.", "Những công trình như đền Parthenon hay đấu trường Colosseum là minh chứng cho trình độ phát triển kiến trúc của hai nền văn minh."], ans: [true, true, false, true] },
+
+      // --- CÁCH MẠNG CÔNG NGHIỆP MCQ (1-15) ---
+      { id: "cm_m1", topic: "cmcn", type: "mcq", q: "Câu 1. Cuộc cách mạng công nghiệp lần thứ nhất diễn ra vào giữa thế kỉ XVIII, khởi đầu ở nước", options: ["Anh.", "Mĩ.", "Đức.", "Pháp."], ans: 0 },
+      { id: "cm_m2", topic: "cmcn", type: "mcq", q: "Câu 2. Sự ra đời của máy hơi nước cuối thế kỉ XVIII gắn liền với công lao to lớn của", options: ["Giêm Oát.", "Giôn Ba – bơ.", "Xti – phen – xơn.", "Các – ben."], ans: 0 },
+      { id: "cm_m3", topic: "cmcn", type: "mcq", q: "Câu 3. Nội dung nào sau đây phản ánh thành tựu của cuộc cách mạng công nghiệp lần thứ nhất trong lĩnh vực giao thông vận tải?", options: ["Xuất hiện lò luyện quặng theo phương pháp mới.", "Sự ra đời và hoàn thiện của động cơ đốt trong.", "Sự phát triển mạnh của ô tô và ngành hàng không.", "Sự xuất hiện của tàu thủy chạy bằng hơi nước."], ans: 3 },
+      { id: "cm_m4", topic: "cmcn", type: "mcq", q: "Câu 4. Nội dung nào sau đây phản ánh thành tựu của cuộc cách mạng công nghiệp lần thứ nhất trong lĩnh vực luyện kim?", options: ["Xuất hiện lò luyện quặng theo phương pháp mới.", "Sự ra đời và hoàn thiện của động cơ hơi nước.", "Sự phát triển mạnh của ô tô và ngành hàng không.", "Sự xuất hiện của chiếc đầu máy xe lửa đầu tiên."], ans: 0 },
+      { id: "cm_m5", topic: "cmcn", type: "mcq", q: "Câu 5. Đặc trưng cơ bản của cuộc cách mạng công nghiệp cuối thế kỉ XVIII – đầu thế kỉ XIX là", options: ["ứng dụng điện tử và công nghệ thông tin để tự động hóa sản xuất.", "sử dụng điện năng với sự ra đời của dây chuyền sản xuất hàng loạt.", "sử dụng năng lượng hơi nước và cơ giới hóa quá trình sản xuất.", "quy trình sản xuất được tối ưu hóa trên nền tảng công nghệ số."], ans: 2 },
+      { id: "cm_m6", topic: "cmcn", type: "mcq", q: "Câu 6. Nhận xét nào sau đây là đúng về cuộc cách mạng công nghiệp lần thứ nhất từ nửa sau thế kỉ XVIII?", options: ["Đánh dấu bước chuyển của nhân loại từ văn minh nông nghiệp sang văn minh công nghiệp.", "Những phát minh về khoa học đã tạo tiền đề trực tiếp dẫn đến những phát minh về kĩ thuật.", "Sự xuất hiện của sản xuất hàng loạt theo dây chuyền và tiêu chuẩn hóa các loại hàng hóa.", "Tự động hóa cao độ trong sản xuất hàng hóa bằng cách sử dụng rộng rãi máy tính điện tử."], ans: 0 },
+      { id: "cm_m7", topic: "cmcn", type: "mcq", q: "Câu 7. Cuộc cách mạng công nghiệp lần thứ hai được tiến hành trong khoảng thời gian nào sau đây?", options: ["Cuối thế kỉ XX đầu thế kỉ XXI.", "Cuối thế kỉ XIX đầu thế kỉ XX.", "Cuối thế kỉ XVII đầu thế kỉ XVIII.", "Cuối thế kỉ XVIII đầu thế kỉ XIX."], ans: 1 },
+      { id: "cm_m8", topic: "cmcn", type: "mcq", q: "Câu 8. Nội dung nào sau đây phản ánh thành tựu của cuộc cách mạng công nghiệp lần thứ hai trong lĩnh vực giao thông vận tải?", options: ["Xuất hiện lò luyện quặng theo phương pháp mới.", "Sự ra đời và hoàn thiện của sản xuất dây chuyền.", "Sự phát triển mạnh của ô tô và ngành hàng không.", "Sự xuất hiện của tàu thủy chạy bằng hơi nước."], ans: 2 },
+      { id: "cm_m9", topic: "cmcn", type: "mcq", q: "Câu 9. Trong cuộc cách mạng công nghiệp lần thứ hai, Thô – mát Ê – đi - xơn đã phát minh ra", options: ["bóng đèn điện.", "động cơ hơi nước.", "máy tính điện tử.", "linh kiện bán dẫn."], ans: 0 },
+      { id: "cm_m10", topic: "cmcn", type: "mcq", q: "Câu 10. Những phát minh về điện trong cuộc cách mạng công nghiệp lần thứ hai đã", options: ["tạo cơ sở trực tiếp cho sự ra đời của công nghiệp chế tạo ô tô và máy bay.", "mở ra khả năng ứng dụng nguồn năng lượng mới vào cuộc sống và sản xuất.", "thúc đẩy mạnh mẽ quá trình khu vực hóa và toàn cầu hóa nền kinh tế thế giới.", "đưa nhân loại bước sang một nền văn minh mới: văn minh hậu công nghiệp."], ans: 1 },
+      { id: "cm_m11", topic: "cmcn", type: "mcq", q: "Câu 11. Nội dung nào sau đây là điểm khác biệt của cuộc cách mạng công nghiệp lần thứ hai so với cuộc cách mạng công nghiệp lần thứ nhất?", options: ["Các phát minh máy móc đều dựa trên sự cải tiến công cụ sẵn có.", "Tự động hóa cao độ bằng cách sử dụng rộng rãi máy tính điện tử.", "Những phát minh khoa học là cơ sở cho những phát minh kĩ thuật.", "Mở rộng cao độ phạm vi, khả năng khám phá, chinh phục vũ trụ."], ans: 2 },
+      { id: "cm_m12", topic: "cmcn", type: "mcq", q: "Câu 12. Nội dung nào sau đây không phản ánh đúng ý nghĩa của các cuộc cách mạng công nghiệp thời kì cận đại?", options: ["Thúc đẩy sự phát triển của lực lượng sản xuất.", "Nhiều trung tâm công nghiệp mới hình thành.", "Thúc đẩy chuyển biến mạnh mẽ trong nông nghiệp.", "Giải quyết triệt để mâu thuẫn trong xã hội tư bản."], ans: 3 },
+      { id: "cm_m13", topic: "cmcn", type: "mcq", q: "Câu 13. Cách mạng công nghiệp thời kì cận đại đã dẫn đến sự hình thành hai giai cấp", options: ["tư sản và vô sản.", "tư sản và tiểu tư sản.", "nông dân và công nhân.", "nông dân và địa chủ."], ans: 0 },
+      { id: "cm_m14", topic: "cmcn", type: "mcq", q: "Câu 14. Một trong những ý nghĩa của các cuộc cách mạng công nghiệp thời kì cận đại đối với kinh tế là", options: ["thúc đẩy sự tăng trưởng của công nghiệp.", "hình thành hai giai cấp tư sản và vô sản.", "hình thành lối sống, tác phong công nghiệp.", "thúc đẩy giao lưu, kết nối văn hoá toàn cầu."], ans: 0 },
+      { id: "cm_m15", topic: "cmcn", type: "mcq", q: "Câu 15. Nội dung nào sau đây phản ánh đúng ý nghĩa của các cuộc cách mạng công nghiệp thời kì cận đại về mặt văn hóa?", options: ["Dẫn đến sự hình thành các lực lượng xã hội mới.", "Thúc đẩy sự giao lưu và kết nối văn hoá toàn cầu.", "Tạo động lực cho sự tăng trưởng của công nghiệp.", "Tạo ra sự dịch chuyển trong tỉ lệ cư dân thành thị."], ans: 1 }
+    ];
+
+    // =========================================================================
+    // 3. TRẠNG THÁI ỨNG DỤNG, XÁO TRỘN, CHẤM ĐIỂM & NHẬT KÍ
+    // =========================================================================
+    const STORAGE_KEYS = {
+      student: "su10_student_v1",
+      settings: "su10_mail_settings_v1",
+      journal: "su10_journal_v1"
+    };
+
+    let currentReviewTopic = "all";
+    let currentExamTopic = "all";
+    let examQuestions = [];
+    let userAnswers = {}; // mcq: index, tf: [bool|null, ...]
+    let examSubmitted = false;
+    let timerSeconds = 45 * 60;
+    let timerInterval = null;
+
+    function showToast(msg) {
+      const el = document.getElementById("toast");
+      el.textContent = msg;
+      el.classList.remove("hidden");
+      clearTimeout(el._t);
+      el._t = setTimeout(() => el.classList.add("hidden"), 3400);
+    }
+
+    function shuffleArray(arr) {
+      const copy = [...arr];
+      for (let i = copy.length - 1; i > 0; i--) {
+        const j = Math.floor(Math.random() * (i + 1));
+        [copy[i], copy[j]] = [copy[j], copy[i]];
+      }
+      return copy;
+    }
+
+    function loadSettings() {
+      try {
+        return JSON.parse(localStorage.getItem(STORAGE_KEYS.settings)) || {};
+      } catch { return {}; }
+    }
+
+    function saveSettings(obj) {
+      localStorage.setItem(STORAGE_KEYS.settings, JSON.stringify(obj));
+    }
+
+    function loadJournal() {
+      try {
+        return JSON.parse(localStorage.getItem(STORAGE_KEYS.journal)) || [];
+      } catch { return []; }
+    }
+
+    function saveJournal(list) {
+      localStorage.setItem(STORAGE_KEYS.journal, JSON.stringify(list));
+    }
+
+    function initStudentAndSettings() {
+      try {
+        const st = JSON.parse(localStorage.getItem(STORAGE_KEYS.student)) || {};
+        document.getElementById("studentName").value = st.name || "";
+        document.getElementById("studentClass").value = st.className || "";
+      } catch {}
+
+      const cfg = loadSettings();
+      document.getElementById("ownerEmailQuick").value = cfg.ownerEmail || "";
+      document.getElementById("cfgOwnerEmail").value = cfg.ownerEmail || "";
+      document.getElementById("cfgEmailjsKey").value = cfg.emailjsKey || "";
+      document.getElementById("cfgEmailjsService").value = cfg.emailjsService || "";
+      document.getElementById("cfgEmailjsTemplate").value = cfg.emailjsTemplate || "";
+    }
+
+    // Pointer Glow for Liquid Glass
+    document.addEventListener("pointermove", (e) => {
+      document.querySelectorAll(".liquid-glass").forEach((card) => {
+        const r = card.getBoundingClientRect();
+        card.style.setProperty("--mx", `${e.clientX - r.left}px`);
+        card.style.setProperty("--my", `${e.clientY - r.top}px`);
+      });
+    });
+
+    // Tab Navigation
+    document.querySelectorAll(".nav-tab").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const tab = btn.dataset.tab;
+        document.querySelectorAll(".nav-tab").forEach((b) => b.classList.remove("glass-btn-primary"));
+        btn.classList.add("glass-btn-primary");
+        document.querySelectorAll(".tab-panel").forEach((p) => p.classList.add("hidden"));
+        document.getElementById(`panel-${tab}`).classList.remove("hidden");
+        if (tab === "journal") renderJournal();
+      });
+    });
+
+    // Render Review Section
+    function renderReview() {
+      const filtersEl = document.getElementById("reviewTopicFilters");
+      filtersEl.innerHTML = TOPICS.map((t) => `
+        <button data-rtopic="${t.id}" class="rtopic-btn glass-btn ${currentReviewTopic === t.id ? "glass-btn-primary" : ""} px-3.5 py-2 rounded-2xl text-xs sm:text-sm font-semibold text-white">
+          ${t.label}
+        </button>
+      `).join("");
+
+      filtersEl.querySelectorAll(".rtopic-btn").forEach((b) => {
+        b.addEventListener("click", () => {
+          currentReviewTopic = b.dataset.rtopic;
+          renderReview();
+        });
+      });
+
+      const list = currentReviewTopic === "all"
+        ? REVIEW_DATA
+        : REVIEW_DATA.filter((item) => item.id === currentReviewTopic);
+
+      document.getElementById("reviewContent").innerHTML = list.map((item) => `
+        <article class="liquid-glass p-5 sm:p-6 space-y-2">
+          <h3 class="text-lg sm:text-xl font-extrabold text-white">${item.title}</h3>
+          <div>${item.html}</div>
+        </article>
+      `).join("");
+    }
+
+    // Build Shuffled Exam
+    function buildExam(topicId) {
+      currentExamTopic = topicId;
+      examSubmitted = false;
+      userAnswers = {};
+      document.getElementById("examResultBox").classList.add("hidden");
+
+      const base = topicId === "all"
+        ? QUESTION_BANK
+        : QUESTION_BANK.filter((q) => q.topic === topicId);
+
+      examQuestions = shuffleArray(base).map((q) => {
+        if (q.type === "mcq") {
+          const pairs = q.options.map((text, idx) => ({ text, isCorrect: idx === q.ans }));
+          const shuffledOpts = shuffleArray(pairs);
+          return {
+            ...q,
+            shuffledOptions: shuffledOpts,
+            correctOptionIndex: shuffledOpts.findIndex((o) => o.isCorrect)
+          };
+        }
+        return { ...q };
+      });
+
+      const minutes = topicId === "all" ? 50 : 20;
+      startTimer(minutes * 60);
+      renderExamTopicButtons();
+      renderExam();
+    }
+
+    function startTimer(sec) {
+      clearInterval(timerInterval);
+      timerSeconds = sec;
+      updateTimerDisplay();
+      timerInterval = setInterval(() => {
+        if (examSubmitted) return;
+        timerSeconds--;
+        if (timerSeconds <= 0) {
+          timerSeconds = 0;
+          clearInterval(timerInterval);
+          submitExam(true);
+        }
+        updateTimerDisplay();
+      }, 1000);
+    }
+
+    function updateTimerDisplay() {
+      const m = String(Math.floor(timerSeconds / 60)).padStart(2, "0");
+      const s = String(timerSeconds % 60).padStart(2, "0");
+      document.getElementById("timerDisplay").textContent = `${m}:${s}`;
+    }
+
+    function renderExamTopicButtons() {
+      const el = document.getElementById("examTopicButtons");
+      el.innerHTML = TOPICS.map((t) => {
+        const count = t.id === "all" ? QUESTION_BANK.length : QUESTION_BANK.filter((q) => q.topic === t.id).length;
+        return `
+          <button data-etopic="${t.id}" class="etopic-btn glass-btn ${currentExamTopic === t.id ? "glass-btn-primary" : ""} px-3 py-1.5 rounded-xl text-xs font-semibold text-white">
+            ${t.label} (${count})
+          </button>
+        `;
+      }).join("");
+
+      el.querySelectorAll(".etopic-btn").forEach((b) => {
+        b.addEventListener("click", () => buildExam(b.dataset.etopic));
+      });
+
+      const scopeLabel = TOPICS.find((t) => t.id === currentExamTopic)?.label || "";
+      document.getElementById("examScopeText").textContent = `Phạm vi: ${scopeLabel}`;
+    }
+
+    function isAnswered(q) {
+      const val = userAnswers[q.id];
+      if (q.type === "mcq") return typeof val === "number";
+      if (q.type === "tf") return Array.isArray(val) && val.every((v) => v === true || v === false);
+      return false;
+    }
+
+    function updateProgress() {
+      const answered = examQuestions.filter(isAnswered).length;
+      const total = examQuestions.length;
+      document.getElementById("examStatsText").textContent = `Tiến độ: ${answered}/${total} câu`;
+      document.getElementById("progressBar").style.width = total ? `${(answered / total) * 100}%` : "0%";
+
+      const nav = document.getElementById("questionNav");
+      nav.innerHTML = examQuestions.map((q, idx) => {
+        const done = isAnswered(q);
+        return `
+          <a href="#q-${q.id}" class="flex items-center justify-center h-8 rounded-lg text-xs font-bold border ${
+            done
+              ? "bg-emerald-400/30 border-emerald-300/60 text-emerald-100"
+              : "bg-white/10 border-white/20 text-white/80 hover:bg-white/20"
+          }">${idx + 1}</a>
+        `;
+      }).join("");
+    }
+
+    function renderExam() {
+      const container = document.getElementById("examQuestionsContainer");
+      const letters = ["A", "B", "C", "D"];
+      const subLetters = ["a", "b", "c", "d"];
+
+      container.innerHTML = examQuestions.map((q, idx) => {
+        const topicLabel = TOPICS.find((t) => t.id === q.topic)?.label || "";
+        if (q.type === "mcq") {
+          return `
+            <div id="q-${q.id}" class="liquid-glass p-5 space-y-3">
+              <div class="flex items-center justify-between gap-2 text-xs text-sky-200 font-semibold">
+                <span>Câu ${idx + 1} • Trắc nghiệm nhiều lựa chọn</span>
+                <span class="px-2.5 py-0.5 rounded-full bg-white/10">${topicLabel}</span>
+              </div>
+              <p class="text-sm sm:text-base font-semibold text-white leading-relaxed">${q.q}</p>
+              <div class="grid grid-cols-1 gap-2">
+                ${q.shuffledOptions.map((opt, oIdx) => {
+                  const selected = userAnswers[q.id] === oIdx;
+                  let stateClass = selected ? "bg-sky-400/30 border-sky-300" : "bg-white/5 border-white/20 hover:bg-white/15";
+                  if (examSubmitted) {
+                    if (oIdx === q.correctOptionIndex) stateClass = "bg-emerald-500/35 border-emerald-300";
+                    else if (selected) stateClass = "bg-rose-500/35 border-rose-300";
+                  }
+                  return `
+                    <button type="button" data-qid="${q.id}" data-oidx="${oIdx}" class="mcq-opt text-left px-4 py-3 rounded-2xl border text-sm transition ${stateClass}">
+                      <strong class="mr-2">${letters[oIdx]}.</strong>${opt.text}
+                    </button>
+                  `;
+                }).join("")}
+              </div>
+            </div>
+          `;
+        }
+
+        const curTf = userAnswers[q.id] || [null, null, null, null];
+        return `
+          <div id="q-${q.id}" class="liquid-glass p-5 space-y-3">
+            <div class="flex items-center justify-between gap-2 text-xs text-fuchsia-200 font-semibold">
+              <span>Câu ${idx + 1} • Trắc nghiệm Đúng / Sai</span>
+              <span class="px-2.5 py-0.5 rounded-full bg-white/10">${topicLabel}</span>
+            </div>
+            <p class="text-sm sm:text-base font-semibold text-white leading-relaxed">${q.q}</p>
+            <div class="space-y-2">
+              ${q.statements.map((st, sIdx) => {
+                const chosen = curTf[sIdx];
+                const expected = q.ans[sIdx];
+                const rowStatus = examSubmitted
+                  ? (chosen === expected ? "border-emerald-300/70 bg-emerald-500/15" : "border-rose-300/70 bg-rose-500/15")
+                  : "border-white/15 bg-white/5";
+                return `
+                  <div class="p-3 rounded-2xl border ${rowStatus} flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3">
+                    <div class="text-xs sm:text-sm text-slate-100 leading-relaxed">
+                      <strong>${subLetters[sIdx]})</strong> ${st}
+                      ${examSubmitted ? `<span class="ml-2 text-xs font-bold text-emerald-200">[Đáp án: ${expected ? "Đúng" : "Sai"}]</span>` : ""}
+                    </div>
+                    <div class="flex gap-2 shrink-0">
+                      <button type="button" data-qid="${q.id}" data-sidx="${sIdx}" data-val="true" class="tf-btn px-3.5 py-1.5 rounded-xl text-xs font-bold border ${chosen === true ? "bg-emerald-400/40 border-emerald-200 text-white" : "bg-white/10 border-white/25 text-slate-200"}">
+                        Đúng
+                      </button>
+                      <button type="button" data-qid="${q.id}" data-sidx="${sIdx}" data-val="false" class="tf-btn px-3.5 py-1.5 rounded-xl text-xs font-bold border ${chosen === false ? "bg-rose-400/40 border-rose-200 text-white" : "bg-white/10 border-white/25 text-slate-200"}">
+                        Sai
+                      </button>
+                    </div>
+                  </div>
+                `;
+              }).join("")}
+            </div>
+          </div>
+        `;
+      }).join("");
+
+      container.querySelectorAll(".mcq-opt").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          if (examSubmitted) return;
+          userAnswers[btn.dataset.qid] = Number(btn.dataset.oidx);
+          renderExam();
+        });
+      });
+
+      container.querySelectorAll(".tf-btn").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          if (examSubmitted) return;
+          const qid = btn.dataset.qid;
+          const sIdx = Number(btn.dataset.sidx);
+          const val = btn.dataset.val === "true";
+          const arr = [...(userAnswers[qid] || [null, null, null, null])];
+          arr[sIdx] = val;
+          userAnswers[qid] = arr;
+          renderExam();
+        });
+      });
+
+      updateProgress();
+    }
+
+    // Quy đổi điểm Đúng/Sai chuẩn (1 ý: 0.1, 2 ý: 0.25, 3 ý: 0.5, 4 ý: 1.0)
+    function tfPoints(correctCount) {
+      if (correctCount === 1) return 0.1;
+      if (correctCount === 2) return 0.25;
+      if (correctCount === 3) return 0.5;
+      if (correctCount === 4) return 1.0;
+      return 0;
+    }
+
+    function gradeExam() {
+      let mcqCorrect = 0;
+      let mcqTotal = 0;
+      let tfTotalPoints = 0;
+      let tfMaxPoints = 0;
+
+      examQuestions.forEach((q) => {
+        if (q.type === "mcq") {
+          mcqTotal++;
+          if (userAnswers[q.id] === q.correctOptionIndex) mcqCorrect++;
+        } else {
+          tfMaxPoints += 1.0;
+          const chosen = userAnswers[q.id] || [];
+          let matches = 0;
+          for (let i = 0; i < 4; i++) {
+            if (chosen[i] === q.ans[i]) matches++;
+          }
+          tfTotalPoints += tfPoints(matches);
+        }
+      });
+
+      const mcqScore = mcqTotal ? (mcqCorrect / mcqTotal) * 10 : 0;
+      const totalRaw = mcqCorrect + tfTotalPoints;
+      const totalMax = mcqTotal + tfMaxPoints;
+      const score10 = totalMax ? Number(((totalRaw / totalMax) * 10).toFixed(2)) : 0;
+
+      return { mcqCorrect, mcqTotal, mcqScore: Number(mcqScore.toFixed(2)), tfTotalPoints: Number(tfTotalPoints.toFixed(2)), tfMaxPoints, score10 };
+    }
+
+    function buildReportText(entry) {
+      return [
+        "BÁO CÁO KẾT QUẢ THI THỬ LỊCH SỬ 10 HK1 (2026-2027)",
+        `Thời gian: ${entry.timestamp}`,
+        `Học sinh: ${entry.studentName} | Lớp: ${entry.studentClass || "N/A"}`,
+        `Bài thi: ${entry.topicLabel}`,
+        `Điểm quy đổi (thang 10): ${entry.score10}`,
+        `MCQ: ${entry.mcqCorrect}/${entry.mcqTotal}`,
+        `Đúng/Sai: ${entry.tfTotalPoints}/${entry.tfMaxPoints} điểm`
+      ].join("\n");
+    }
+
+    async function sendReportToOwner(entry) {
+      const cfg = loadSettings();
+      const ownerEmail = (document.getElementById("ownerEmailQuick").value || cfg.ownerEmail || "").trim();
+      const reportText = buildReportText(entry);
+
+      if (cfg.emailjsKey && cfg.emailjsService && cfg.emailjsTemplate && ownerEmail) {
+        try {
+          const res = await fetch("https://api.emailjs.com/api/v1.0/email/send", {
+            method: "POST",
+            headers: { "Content-Type": "application/json" },
+            body: JSON.stringify({
+              service_id: cfg.emailjsService,
+              template_id: cfg.emailjsTemplate,
+              user_id: cfg.emailjsKey,
+              template_params: {
+                to_email: ownerEmail,
+                student_name: entry.studentName,
+                student_class: entry.studentClass,
+                exam_title: entry.topicLabel,
+                score: entry.score10,
+                report: reportText
+              }
+            })
+          });
+          if (res.ok) {
+            showToast(`Đã gửi báo cáo tự động tới ${ownerEmail}`);
+            return;
+          }
+        } catch {}
+      }
+
+      if (ownerEmail) {
+        const subject = encodeURIComponent(`[Sử 10 HK1] Kết quả thi thử - ${entry.studentName} (${entry.score10}đ)`);
+        const body = encodeURIComponent(reportText);
+        window.open(`mailto:${ownerEmail}?subject=${subject}&body=${body}`, "_blank");
+        showToast(`Đã lưu nhật kí & mở mail gửi tới ${ownerEmail}`);
+      } else {
+        showToast("Đã lưu nhật kí. Hãy nhập Email chủ ở tab Cấu hình để gửi mail.");
+      }
+    }
+
+    function submitExam(isAuto = false) {
+      if (examSubmitted) return;
+      const studentName = document.getElementById("studentName").value.trim() || "Học sinh ẩn danh";
+      const studentClass = document.getElementById("studentClass").value.trim();
+
+      examSubmitted = true;
+      clearInterval(timerInterval);
+      renderExam();
+
+      const grades = gradeExam();
+      const topicLabel = TOPICS.find((t) => t.id === currentExamTopic)?.label || "Tổng hợp";
+      const entry = {
+        id: "rec_" + Date.now(),
+        timestamp: new Date().toLocaleString("vi-VN"),
+        studentName,
+        studentClass,
+        topicId: currentExamTopic,
+        topicLabel,
+        ...grades
+      };
+
+      const journal = loadJournal();
+      journal.unshift(entry);
+      saveJournal(journal);
+
+      const box = document.getElementById("examResultBox");
+      box.classList.remove("hidden");
+      box.innerHTML = `
+        <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3">
+          <div>
+            <div class="text-xs uppercase tracking-wider text-emerald-200 font-bold">${isAuto ? "Hết giờ — Tự động nộp bài" : "Đã nộp bài & chấm điểm"}</div>
+            <h3 class="text-2xl font-extrabold text-white mt-1">Điểm quy đổi: ${grades.score10} / 10</h3>
+            <p class="text-sm text-slate-100/85 mt-1">
+              Trắc nghiệm MCQ: <strong>${grades.mcqCorrect}/${grades.mcqTotal}</strong> câu •
+              Đúng/Sai: <strong>${grades.tfTotalPoints}/${grades.tfMaxPoints}</strong> điểm
+            </p>
+          </div>
+          <div class="flex flex-wrap gap-2">
+            <button id="resendMailBtn" class="glass-btn glass-btn-primary px-4 py-2.5 rounded-2xl text-sm font-bold text-white">
+              Gửi lại Mail chủ
+            </button>
+            <button id="copyReportBtn" class="glass-btn px-4 py-2.5 rounded-2xl text-sm font-semibold text-white">
+              Sao chép báo cáo
+            </button>
+          </div>
+        </div>
+      `;
+
+      document.getElementById("resendMailBtn").addEventListener("click", () => sendReportToOwner(entry));
+      document.getElementById("copyReportBtn").addEventListener("click", () => {
+        const ta = document.createElement("textarea");
+        ta.value = buildReportText(entry);
+        document.body.appendChild(ta);
+        ta.select();
+        document.execCommand("copy");
+        document.body.removeChild(ta);
+        showToast("Đã sao chép báo cáo kết quả!");
+      });
+
+      box.scrollIntoView({ behavior: "smooth", block: "nearest" });
+      sendReportToOwner(entry);
+    }
+
+    // Journal Rendering & Export
+    function renderJournal() {
+      const list = loadJournal();
+      const tbody = document.getElementById("journalTableBody");
+      if (!list.length) {
+        tbody.innerHTML = `<tr><td colspan="6" class="text-center text-slate-300 py-6">Chưa có bản ghi làm bài nào.</td></tr>`;
+        return;
+      }
+      tbody.innerHTML = list.map((r) => `
+        <tr>
+          <td>${r.timestamp}</td>
+          <td class="font-semibold">${r.studentName}</td>
+          <td>${r.studentClass || "-"}</td>
+          <td>${r.topicLabel}</td>
+          <td class="font-bold text-emerald-200">${r.score10}đ</td>
+          <td>
+            <button data-rid="${r.id}" class="mail-row-btn glass-btn px-3 py-1 rounded-xl text-xs font-semibold">Gửi mail</button>
+          </td>
+        </tr>
+      `).join("");
+
+      tbody.querySelectorAll(".mail-row-btn").forEach((b) => {
+        b.addEventListener("click", () => {
+          const item = list.find((x) => x.id === b.dataset.rid);
+          if (item) sendReportToOwner(item);
+        });
+      });
+    }
+
+    function downloadFile(content, filename, mime) {
+      const blob = new Blob([content], { type: mime });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement("a");
+      a.href = url;
+      a.download = filename;
+      a.click();
+      URL.revokeObjectURL(url);
+    }
+
+    // Event Listeners
+    document.getElementById("saveStudentBtn").addEventListener("click", () => {
+      const name = document.getElementById("studentName").value.trim();
+      const className = document.getElementById("studentClass").value.trim();
+      const ownerEmail = document.getElementById("ownerEmailQuick").value.trim();
+      localStorage.setItem(STORAGE_KEYS.student, JSON.stringify({ name, className }));
+      const cfg = loadSettings();
+      saveSettings({ ...cfg, ownerEmail });
+      document.getElementById("cfgOwnerEmail").value = ownerEmail;
+      showToast("Đã lưu thông tin học sinh & email chủ.");
+    });
+
+    document.getElementById("reshuffleBtn").addEventListener("click", () => {
+      buildExam(currentExamTopic);
+      showToast("Đã xáo trộn lại câu hỏi và đáp án!");
+    });
+
+    document.getElementById("submitExamBtn").addEventListener("click", () => submitExam(false));
+
+    document.getElementById("exportCsvBtn").addEventListener("click", () => {
+      const list = loadJournal();
+      const header = "Thoi gian,Ho ten,Lop,Bai thi,Diem,MCQ dung,Tong MCQ,Diem DungSai\n";
+      const rows = list.map((r) => `"${r.timestamp}","${r.studentName}","${r.studentClass}","${r.topicLabel}",${r.score10},${r.mcqCorrect},${r.mcqTotal},${r.tfTotalPoints}`).join("\n");
+      downloadFile("\uFEFF" + header + rows, "nhat-ki-su10.csv", "text/csv;charset=utf-8;");
+    });
+
+    document.getElementById("exportJsonBtn").addEventListener("click", () => {
+      downloadFile(JSON.stringify(loadJournal(), null, 2), "nhat-ki-su10.json", "application/json");
+    });
+
+    document.getElementById("clearJournalBtn").addEventListener("click", () => {
+      saveJournal([]);
+      renderJournal();
+      showToast("Đã xóa toàn bộ nhật kí làm bài.");
+    });
+
+    document.getElementById("saveSettingsBtn").addEventListener("click", () => {
+      const cfg = {
+        ownerEmail: document.getElementById("cfgOwnerEmail").value.trim(),
+        emailjsKey: document.getElementById("cfgEmailjsKey").value.trim(),
+        emailjsService: document.getElementById("cfgEmailjsService").value.trim(),
+        emailjsTemplate: document.getElementById("cfgEmailjsTemplate").value.trim()
+      };
+      saveSettings(cfg);
+      document.getElementById("ownerEmailQuick").value = cfg.ownerEmail;
+      showToast("Đã lưu cấu hình Email chủ.");
+    });
+
+    document.getElementById("testMailBtn").addEventListener("click", () => {
+      const list = loadJournal();
+      if (!list.length) {
+        showToast("Chưa có bài làm nào để test gửi.");
+        return;
+      }
+      sendReportToOwner(list[0]);
+    });
+
+    // Boot
+    initStudentAndSettings();
+    renderReview();
+    buildExam("all");
+    renderJournal();
+  </script>
+</body>
+</html>
